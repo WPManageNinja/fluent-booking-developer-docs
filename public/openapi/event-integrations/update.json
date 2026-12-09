@@ -19,7 +19,7 @@
         "tags": [
           "Event Integrations"
         ],
-        "description": "Handler: `CalendarIntegrationController@update`. Source: `fluent-booking/app/Http/Routes/api.php:153`.",
+        "description": "Handler: `CalendarIntegrationController@update`. Source: `fluent-booking/app/Http/Routes/api.php:156`.",
         "parameters": [
           {
             "name": "id",

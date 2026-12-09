@@ -19,7 +19,7 @@
         "tags": [
           "Bookings"
         ],
-        "description": "Handler: `BookingController@rescheduleBooking`. Source: `fluent-booking/app/Http/Routes/api.php:70`.",
+        "description": "Handler: `BookingController@rescheduleBooking`. Source: `fluent-booking/app/Http/Routes/api.php:72`.",
         "parameters": [
           {
             "name": "event_id",

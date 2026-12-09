@@ -19,7 +19,7 @@
         "tags": [
           "Schedules"
         ],
-        "description": "Handler: `SchedulesController@updateCrmTags`. Source: `fluent-booking/app/Http/Routes/api.php:85`.",
+        "description": "Handler: `SchedulesController@updateCrmTags`. Source: `fluent-booking/app/Http/Routes/api.php:87`.",
         "parameters": [
           {
             "name": "id",

@@ -19,7 +19,7 @@
         "tags": [
           "Settings"
         ],
-        "description": "Handler: `SettingsController@updateThemeSettings`. Source: `fluent-booking/app/Http/Routes/api.php:105`.",
+        "description": "Handler: `SettingsController@updateThemeSettings`. Source: `fluent-booking/app/Http/Routes/api.php:107`.",
         "parameters": [],
         "security": [
           {

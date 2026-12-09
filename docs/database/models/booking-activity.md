@@ -46,3 +46,9 @@ Activity stream entries tied to a booking — status changes, notes, and audit l
 | Method | Signature |
 | --- | --- |
 | `booking()` | `—` |
+| `isReason()` | `—` |
+| `lastSlashedReasonId()` | `—` |
+| `hasSlashedReason()` | `—` |
+| `getDescriptionText()` | `—` |
+| `getSafeDescription()` | `—` |
+| `withSafeDescriptions()` | `$activities` |

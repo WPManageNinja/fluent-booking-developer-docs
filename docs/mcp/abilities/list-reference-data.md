@@ -1,12 +1,12 @@
 ---
 title: List reference data
-description: "The lookup lists get-booking-context leaves out on larger sites, plus the ones only configuration work needs: hosts, calendars, location providers, an event type's booking fields,…"
+description: "List hosts, calendars, location providers, the booking fields of an event type, or availability schedules: the lookups that configuration work needs. Ask only for the kinds you ne…"
 outline: false
 ---
 
 # `fluent-booking/list-reference-data`
 
-The lookup lists get-booking-context leaves out on larger sites, plus the ones only configuration work needs: hosts, calendars, location providers, an event type's booking fields, and availability schedules. Ask only for the kinds you need.
+List hosts, calendars, location providers, the booking fields of an event type, or availability schedules: the lookups that configuration work needs. Ask only for the kinds you need.
 
 ## Ability
 
@@ -17,7 +17,7 @@ The lookup lists get-booking-context leaves out on larger sites, plus the ones o
 - **Permission callback:** `PermissionGate::readGate()`
 - **Requires:** MCP enabled and an authenticated application password; each tool scopes its own query to what the caller may see
 - **Handler:** `SchedulingTools::listReferenceData()`
-- **Source:** `fluent-booking/app/Modules/MCP/Tools/SchedulingTools.php:182`
+- **Source:** `fluent-booking/app/Modules/MCP/Tools/SchedulingTools.php:193`
 
 ## Input schema
 

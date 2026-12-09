@@ -11,7 +11,7 @@ aside: false
 - **Path:** `/calendars/{id}/events/{event_id}/email-notifications`
 - **Edition:** Core
 - **Controller:** `CalendarController@getEventEmailNotifications`
-- **Route source:** `fluent-booking/app/Http/Routes/api.php:41`
+- **Route source:** `fluent-booking/app/Http/Routes/api.php:43`
 - **Policy:** `CalendarPolicy`
 
 <OAOperation operationId="getEventEmailNotifications" specUrl="/openapi/public/event-notifications/get-event-email-notifications.json" />

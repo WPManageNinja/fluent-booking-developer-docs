@@ -11,7 +11,7 @@ aside: false
 - **Path:** `/calendars/{id}/events/{event_id}`
 - **Edition:** Core
 - **Controller:** `CalendarController@patchCalendarEvent`
-- **Route source:** `fluent-booking/app/Http/Routes/api.php:33`
+- **Route source:** `fluent-booking/app/Http/Routes/api.php:35`
 - **Policy:** `CalendarPolicy`
 
 <OAOperation operationId="patchCalendarEvent" specUrl="/openapi/public/events/patch-calendar-event.json" />

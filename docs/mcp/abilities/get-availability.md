@@ -1,12 +1,12 @@
 ---
 title: Get availability
-description: Availability schedules — the weekly hours and date overrides an event type draws on. Lists them, or returns one in full when schedule_id is given. Hours are returned in the schedu…
+description: List availability schedules (the weekly hours and date overrides event types draw on), or return one in full by schedule_id. Hours are returned in the schedule's own timezone unle…
 outline: false
 ---
 
 # `fluent-booking/get-availability`
 
-Availability schedules — the weekly hours and date overrides an event type draws on. Lists them, or returns one in full when schedule_id is given. Hours are returned in the schedule's own timezone unless you ask for another.
+List availability schedules (the weekly hours and date overrides event types draw on), or return one in full by schedule_id. Hours are returned in the schedule's own timezone unless you ask for another.
 
 ## Ability
 
@@ -17,7 +17,7 @@ Availability schedules — the weekly hours and date overrides an event type dra
 - **Permission callback:** `PermissionGate::readGate()`
 - **Requires:** MCP enabled and an authenticated application password; each tool scopes its own query to what the caller may see
 - **Handler:** `SchedulingTools::getAvailability()`
-- **Source:** `fluent-booking/app/Modules/MCP/Tools/SchedulingTools.php:45`
+- **Source:** `fluent-booking/app/Modules/MCP/Tools/SchedulingTools.php:46`
 
 ## Input schema
 

@@ -18,7 +18,7 @@ FluentBooking schedules its recurring work with Action Scheduler under the `flue
 
 - **Interval:** Every 5 minutes (`60 * 5` seconds)
 - **Handler:** `FiveMinuteScheduler::handle()`
-- **Source:** `fluent-booking/app/Hooks/Scheduler/FiveMinuteScheduler.php:14`
+- **Source:** `fluent-booking/app/Hooks/Scheduler/FiveMinuteScheduler.php:15`
 
 **Each run**
 
@@ -41,12 +41,13 @@ add_action('fluent_booking_five_minutes_tasks', function () {
 
 - **Interval:** Daily (`60 * 60 * 24` seconds)
 - **Handler:** `DailyScheduler::handleDailyTasks()`
-- **Source:** `fluent-booking/app/Hooks/Scheduler/DailyScheduler.php:17`
+- **Source:** `fluent-booking/app/Hooks/Scheduler/DailyScheduler.php:18`
 
 **Each run**
 
 - `maybeSendUsageData()`
 - `WriteGuard::purgeExpired()`
+- `CalendarCache::deleteAllOldExpiredCache()`
 - `SummaryReportService::maybeSendSummary()`
 
 ```php

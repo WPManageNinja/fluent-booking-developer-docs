@@ -29,6 +29,7 @@ These routes are registered with: `SettingsPolicy`, `PlatformPolicy`, `SuperAdmi
 | `GET` | `/settings/mcp` | Core | [Mcp Get Settings](/rest-api/operations/settings/mcp-get-settings) | `McpController@getSettings` |
 | `POST` | `/settings/mcp` | Core | [Update Settings](/rest-api/operations/settings/update-settings) | `McpController@updateSettings` |
 | `POST` | `/settings/mcp/install-adapter` | Core | [Install Adapter](/rest-api/operations/settings/install-adapter) | `McpController@installAdapter` |
+| `POST` | `/settings/mcp/hub-enable` | Core | [Enable Hub](/rest-api/operations/settings/enable-hub) | `McpController@enableHub` |
 | `GET` | `/settings/team` | <span class="pro-badge">PRO</span> | [Get Team Members](/rest-api/operations/settings/get-team-members) | `TeamController@getTeamMembers` |
 | `GET` | `/settings/spam-protection` | <span class="pro-badge">PRO</span> | [Spam Protection Get Settings](/rest-api/operations/settings/spam-protection-get-settings) | `SpamProtectionController@getSettings` |
 | `POST` | `/settings/spam-protection` | <span class="pro-badge">PRO</span> | [Save Settings](/rest-api/operations/settings/save-settings) | `SpamProtectionController@saveSettings` |

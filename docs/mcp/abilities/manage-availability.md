@@ -1,23 +1,23 @@
 ---
 title: Manage availability
-description: Create, rename, edit, clone, set as default or delete an availability schedule. dry_run previews any action and changes nothing. update replaces the whole weekly grid and delete r…
+description: Create, rename, edit, clone, set as default or delete an availability schedule. update replaces the weekly_schedules or date_overrides it is sent; the one you omit is kept. update…
 outline: false
 ---
 
 # `fluent-booking/manage-availability`
 
-Create, rename, edit, clone, set as default or delete an availability schedule. dry_run previews any action and changes nothing. update replaces the whole weekly grid and delete removes the schedule, so both need a confirm_token from a dry run; delete also refuses a schedule still in use.
+Create, rename, edit, clone, set as default or delete an availability schedule. update replaces the weekly_schedules or date_overrides it is sent; the one you omit is kept. update and delete need a confirm_token from a dry_run; delete refuses a schedule in use.
 
 ## Ability
 
 - **Kind:** Tool
 - **Toolset:** `scheduling`
 - **Edition:** Core
-- **Mode:** destructive
+- **Mode:** write
 - **Permission callback:** `PermissionGate::scheduleWriteGate()`
 - **Requires:** one of `manage_own_calendar`, `manage_other_calendars`, `manage_other_availabilities`, `manage_all_data` — see [Permissions](/platform/permissions)
 - **Handler:** `SchedulingTools::manageAvailability()`
-- **Source:** `fluent-booking/app/Modules/MCP/Tools/SchedulingTools.php:73`
+- **Source:** `fluent-booking/app/Modules/MCP/Tools/SchedulingTools.php:74`
 
 ## Input schema
 
@@ -27,11 +27,11 @@ Create, rename, edit, clone, set as default or delete an availability schedule. 
 | `schedule_id` | `integer` | No | Required for everything except create. |
 | `title` | `string` | No | Required for create and rename. |
 | `timezone` | `string` | No | IANA zone the weekly hours and overrides are expressed in. Defaults to the schedule's own. |
-| `weekly_schedules` | `object` | No | update only. Keyed sun..sat, each {enabled, slots:[{start,end}]} in 24h HH:MM. Replaces the whole grid. |
-| `date_overrides` | `object` | No | update only. Keyed by date, each Y-m-d mapping to [{start,end}] in 24h HH:MM. Replaces all existing overrides; dates in the past are dropped. |
-| `dry_run` | `boolean` | No | Preview any action without changing anything. |
+| `weekly_schedules` | `object` | No | update only. Keyed sun..sat, each {enabled, slots:[{start,end}]} in 24h HH:MM. Replaces the whole weekly grid; omit it to keep the stored one. |
+| `date_overrides` | `object` | No | update only. Keyed by date (YYYY-MM-DD): [] closes that whole day, [{start,end}] in 24h HH:MM sets its hours. Replaces every stored override, so send the ones to keep too; omit it to keep them all. |
+| `dry_run` | `boolean` | No | Preview only; changes nothing. |
 | `confirm_token` | `string` | No | From a dry run. Required for update and delete. |
-| `idempotency_key` | `string` | No | Your own id for this change. Retrying with the same key replays the first result instead of repeating the change. |
+| `idempotency_key` | `string` | No | Your unique key: a retry with it returns the first result. |
 
 ## Example call
 

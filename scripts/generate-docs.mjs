@@ -82,6 +82,7 @@ const ACTION_CATEGORIES = [
       /\/saving_addons/,
       /\/short_code_render/,
       /\/starting_scheduling_ajax/,
+      /\/pre_after_booking/,
     ],
   },
   {
@@ -97,6 +98,7 @@ const ACTION_CATEGORIES = [
       /\/(before|after)_delete_calendar_event/,
       /\/after_update_event_details/,
       /\/before_get_all_calendars/,
+      /\/calendar_slug_changed/,
     ],
   },
   {
@@ -119,7 +121,7 @@ const ACTION_CATEGORIES = [
       /\/integration_/,
       /\/(disconnect|save)_integration/,
       /\/(create|patch|delete|cancel|refresh)_remote_calendar/,
-      /\/disconnect_remote_calendar/,
+      /_disconnect_remote_calendar/,
       /\/disconnect_general_integration_feed_/,
       /\/(google|outlook|zoom|twilio)_/,
       /^fluent_calendar\//,
@@ -179,6 +181,12 @@ const ACTION_CATEGORIES = [
     description: 'Action hooks fired during coupon lifecycle events (Pro).',
     matchers: [/\/coupon_/, /\/(before|after)_delete_coupon/],
   },
+  {
+    slug: 'mcp-server',
+    title: 'MCP Server',
+    description: 'Action hooks fired by the MCP server while it registers abilities and runs tool writes.',
+    matchers: [/\/mcp_/],
+  },
 ]
 
 const FILTER_CATEGORIES = [
@@ -196,6 +204,10 @@ const FILTER_CATEGORIES = [
       /\/booking_status_changing_times_schema/,
       /\/buffer_times_schema/,
       /\/payment_coupon_field/,
+      /\/(initialize_booking_data|custom_fields_types)/,
+      /\/schedule_(validation_rules_data|custom_field_data|receipt_data)/,
+      /\/pre_schedule_validation_error/,
+      /\/(enforce_phone_validation|phone_(min|max)_digits)/,
     ],
   },
   {
@@ -207,6 +219,9 @@ const FILTER_CATEGORIES = [
       /\/get_calendar_event_settings/,
       /\/(create_calendar|create_calendar_event)_validation_rule/,
       /\/get_event_payment_settings/,
+      /\/public_event_(settings_keys|vars)/,
+      /\/(update_event_details|update_recurring_settings)_validation_rule/,
+      /\/slot_slug/,
     ],
   },
   {
@@ -217,6 +232,12 @@ const FILTER_CATEGORIES = [
       /\/availability_schedule_options/,
       /\/available_(date_formats|slots_for_view)/,
       /\/fallback_timezone/,
+      /\/manual_offset_timezone/,
+      /\/(meeting_durations|meeting_multi_durations|slot_intervals|override_select_times|week_select_times|weekly_schedule)_schema/,
+      /\/(local|remote)_booked_events/,
+      /\/skip_no_conflict/,
+      /\/recurring_default_occurrence/,
+      /\/max_booking_duration_minutes/,
     ],
   },
   {
@@ -236,6 +257,11 @@ const FILTER_CATEGORIES = [
       /\/event_short_description/,
       /\/payment_receipt\//,
       /\/event_landing_page_vars/,
+      /\/location_(details_html|details_text|icon_heading_html)/,
+      /\/front_app_show_footer/,
+      /\/login_header/,
+      /\/payment_receipt_html/,
+      /\/is_rtl/,
     ],
   },
   {
@@ -255,6 +281,10 @@ const FILTER_CATEGORIES = [
       /\/booking_per_page_options/,
       /\/editor_shortcodes_groups/,
       /\/get_general_integration_feed_/,
+      /\/max_per_page/,
+      /\/(optin_enabled|allow_share_stats|share_stats_data)/,
+      /\/(render_top_menu_bar|title_suffix|settings_menu_items)/,
+      /\/(global_modules|supported_featured|pro_upgrade_base_url|license_grace_period_days)/,
     ],
   },
   {
@@ -284,6 +314,35 @@ const FILTER_CATEGORIES = [
     ],
   },
   {
+    slug: 'security-and-network',
+    title: 'Security & Network',
+    description: 'Filters over client IP resolution, trusted proxies, public request rate limits, and remote URL checks.',
+    matchers: [
+      /\/(user_ip|trusted_proxies|cloudflare_ip_ranges)/,
+      /\/public_ajax_ratelimit/,
+      /\/reject_unsafe_remote_urls/,
+    ],
+  },
+  {
+    slug: 'notifications-and-email',
+    title: 'Notifications & Email',
+    description: 'Filters over the notification feeds, the mailer, the sender addresses, and the rules that mute a notification.',
+    matchers: [
+      /\/global_notification_/,
+      /\/notifying_async_/,
+      /\/suppress_notifications/,
+      /\/late_payment_email/,
+      /\/verfied_email_senders/,
+      /\/mail$/,
+    ],
+  },
+  {
+    slug: 'mcp-server',
+    title: 'MCP Server',
+    description: 'Filters over the MCP tool registry, the ability and prompt lists, and the server instructions.',
+    matchers: [/\/mcp_/],
+  },
+  {
     slug: 'payments-and-advanced',
     title: 'Payments & Advanced',
     description: 'Filters for payment processing, currency handling, gateway settings, and stripe/paypal-specific behavior.',
@@ -293,6 +352,9 @@ const FILTER_CATEGORIES = [
       /\/create_draft_(order|transactions)/,
       /\/(create|default)_coupon_data/,
       /^fluent_booking_(stripe|global_checkout_mode|form_disable_stripe_connect)/,
+      /\/(event_enabled_payment_methods|zero_decimal_currencies|total_payment_widget)/,
+      /\/(process_paypal_ipn_data|paypal_allow_unverified_live_ipn)/,
+      /\/payment_booking_field/,
     ],
   },
   {
@@ -309,6 +371,12 @@ const FILTER_CATEGORIES = [
       /\/crm_(meeting_data|meetings_response|trigger_calendar_options)/,
       /\/booking_webhook_request/,
       /\/get_payment_(connect_info|settings_disconnect)_/,
+      /\/zoom_/,
+      /\/remote_calendar_(providers|connection_feeds)/,
+      /\/(verify_calendar_api|verify_save_caldav_credential_)/,
+      /\/will_refresh_woo_cart/,
+      /\/save_integration_(settings|value)_/,
+      /\/get_client_(settings|field_settings)_/,
     ],
   },
 ]

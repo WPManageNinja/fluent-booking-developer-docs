@@ -19,7 +19,7 @@
         "tags": [
           "Availability Schedules"
         ],
-        "description": "Handler: `AvailabilityController@index`. Source: `fluent-booking/app/Http/Routes/api.php:127`.",
+        "description": "Handler: `AvailabilityController@index`. Source: `fluent-booking/app/Http/Routes/api.php:130`.",
         "parameters": [],
         "security": [
           {

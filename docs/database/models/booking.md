@@ -80,6 +80,7 @@ Represents an individual booking (appointment) created when an attendee schedule
 | Scope | Parameters |
 | --- | --- |
 | `WhereHostAccess` | `$query, $userId` |
+| `WhereHostedBy` | `$query, $userId` |
 | `OwnedByAttendee` | `$query, $userId, $email` |
 | `Upcoming` | `$query` |
 | `Past` | `$query` |
@@ -114,6 +115,7 @@ Represents an individual booking (appointment) created when an attendee schedule
 | `getAttendeeStartTime()` | `$format = 'Y-m-d H:i:s'` |
 | `getAttendeeEndTime()` | `$format = 'Y-m-d H:i:s'` |
 | `getOtherBookingTimes()` | `—` |
+| `getAllOccurrenceTimes()` | `$timeZone` |
 | `getAllBookingShortTimes()` | `$timeZone = 'UTC', $withTimeZone = false` |
 | `getAllBookingFullTimes()` | `$timeZone = 'UTC', $withTimeZone = false` |
 | `getHostAndGuestDetailsHtml()` | `—` |
@@ -148,8 +150,14 @@ Represents an individual booking (appointment) created when an attendee schedule
 | `getRescheduleUrl()` | `—` |
 | `getCancelUrl()` | `—` |
 | `hasBookingAccess()` | `—` |
+| `hideGuestCredentials()` | `$bookings` |
+| `hideOrderCredentials()` | `$order` |
+| `withoutGuestCredentialAccess()` | `$bookings` |
+| `isGuestCredentialHidden()` | `—` |
 | `canCancel()` | `—` |
 | `canReschedule()` | `—` |
+| `isOfflinePayment()` | `—` |
+| `isUnpaidOfflinePayment()` | `—` |
 | `isMultiGuestBooking()` | `—` |
 | `isRoundRobinBooking()` | `—` |
 | `isMultiHostBooking()` | `—` |

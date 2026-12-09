@@ -7,25 +7,26 @@ description: Action hooks for calendar and event-type creation, updates, deletio
 
 Action hooks for calendar and event-type creation, updates, deletion, and event ordering.
 
-13 unique action hooks currently map to this category, across 16 call sites.
+14 unique action hooks currently map to this category, across 17 call sites.
 
 ## Hook Inventory
 
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
-| [`fluent_booking/after_create_calendar`](#fluentbookingaftercreatecalendar) | Core | 2 | `fluent-booking/app/Http/Controllers/CalendarController.php:451` |
-| [`fluent_booking/after_create_calendar_slot`](#fluentbookingaftercreatecalendarslot) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:453` |
-| [`fluent_booking/after_create_event`](#fluentbookingaftercreateevent) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:767` |
-| [`fluent_booking/after_delete_calendar`](#fluentbookingafterdeletecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:1244` |
+| [`fluent_booking/after_create_calendar`](#fluentbookingaftercreatecalendar) | Core | 2 | `fluent-booking/app/Http/Controllers/CalendarController.php:466` |
+| [`fluent_booking/after_create_calendar_slot`](#fluentbookingaftercreatecalendarslot) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:468` |
+| [`fluent_booking/after_create_event`](#fluentbookingaftercreateevent) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:896` |
+| [`fluent_booking/after_delete_calendar`](#fluentbookingafterdeletecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:1401` |
 | [`fluent_booking/after_delete_calendar_event`](#fluentbookingafterdeletecalendarevent) | Core | 2 | `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:37` |
-| [`fluent_booking/after_update_calendar`](#fluentbookingafterupdatecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:582` |
-| [`fluent_booking/after_update_event_details`](#fluentbookingafterupdateeventdetails) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:845` |
-| [`fluent_booking/before_create_calendar`](#fluentbookingbeforecreatecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:303` |
-| [`fluent_booking/before_create_event`](#fluentbookingbeforecreateevent) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:763` |
-| [`fluent_booking/before_delete_calendar`](#fluentbookingbeforedeletecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:1240` |
+| [`fluent_booking/after_update_calendar`](#fluentbookingafterupdatecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:640` |
+| [`fluent_booking/after_update_event_details`](#fluentbookingafterupdateeventdetails) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:974` |
+| [`fluent_booking/before_create_calendar`](#fluentbookingbeforecreatecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:306` |
+| [`fluent_booking/before_create_event`](#fluentbookingbeforecreateevent) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:892` |
+| [`fluent_booking/before_delete_calendar`](#fluentbookingbeforedeletecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:1397` |
 | [`fluent_booking/before_delete_calendar_event`](#fluentbookingbeforedeletecalendarevent) | Core | 2 | `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:35` |
 | [`fluent_booking/before_get_all_calendars`](#fluentbookingbeforegetallcalendars) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:26` |
-| [`fluent_booking/before_update_calendar`](#fluentbookingbeforeupdatecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:578` |
+| [`fluent_booking/before_update_calendar`](#fluentbookingbeforeupdatecalendar) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:636` |
+| [`fluent_booking/calendar_slug_changed`](#fluentbookingcalendarslugchanged) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:604` |
 
 <a id="fluentbookingaftercreatecalendar"></a>
 
@@ -37,8 +38,8 @@ Action hooks for calendar and event-type creation, updates, deletion, and event 
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:451`
-- `fluent-booking/app/Services/CalendarService.php:52`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:466`
+- `fluent-booking/app/Services/CalendarService.php:58`
 
 **Example**
 
@@ -58,7 +59,7 @@ add_action('fluent_booking/after_create_calendar', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:453`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:468`
 
 **Example**
 
@@ -78,7 +79,7 @@ add_action('fluent_booking/after_create_calendar_slot', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:767`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:896`
 
 **Example**
 
@@ -98,7 +99,7 @@ add_action('fluent_booking/after_create_event', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:1244`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:1401`
 
 **Example**
 
@@ -119,7 +120,7 @@ add_action('fluent_booking/after_delete_calendar', function (...$args) {
 **Source locations**
 
 - `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:37`
-- `fluent-booking/app/Http/Controllers/CalendarController.php:1216`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:1373`
 
 **Example**
 
@@ -139,7 +140,7 @@ add_action('fluent_booking/after_delete_calendar_event', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:582`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:640`
 
 **Example**
 
@@ -159,7 +160,7 @@ add_action('fluent_booking/after_update_calendar', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:845`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:974`
 
 **Example**
 
@@ -179,7 +180,7 @@ add_action('fluent_booking/after_update_event_details', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:303`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:306`
 
 **Example**
 
@@ -199,7 +200,7 @@ add_action('fluent_booking/before_create_calendar', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:763`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:892`
 
 **Example**
 
@@ -219,7 +220,7 @@ add_action('fluent_booking/before_create_event', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:1240`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:1397`
 
 **Example**
 
@@ -240,7 +241,7 @@ add_action('fluent_booking/before_delete_calendar', function (...$args) {
 **Source locations**
 
 - `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:35`
-- `fluent-booking/app/Http/Controllers/CalendarController.php:1212`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:1369`
 
 **Example**
 
@@ -280,12 +281,32 @@ add_action('fluent_booking/before_get_all_calendars', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:578`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:636`
 
 **Example**
 
 ```php
 add_action('fluent_booking/before_update_calendar', function (...$args) {
+    // Your custom logic here.
+}, 10, count($args ?? []));
+```
+
+<a id="fluentbookingcalendarslugchanged"></a>
+
+## `fluent_booking/calendar_slug_changed`
+
+- **Type:** action
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Http/Controllers/CalendarController.php:604`
+
+**Example**
+
+```php
+add_action('fluent_booking/calendar_slug_changed', function (...$args) {
     // Your custom logic here.
 }, 10, count($args ?? []));
 ```

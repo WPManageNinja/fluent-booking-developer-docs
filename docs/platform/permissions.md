@@ -39,10 +39,10 @@ A policy with no routes is not attached to any route group — it exists for a s
 | --- | --- | --- | --- | --- | --- |
 | `AdminPolicy` | Core | 3 | — | — | `canManageOtherHosts()` |
 | `AvailabilityPolicy` | Core | 9 | `manage_all_data`, `manage_other_availabilities`, `manage_own_calendar`, `read_and_use_other_availabilities` | — | — |
-| `CalendarEventPolicy` | Core | 7 | `manage_all_bookings`, `manage_all_data`, `manage_other_calendars`, `read_other_calendars` | — | — |
-| `CalendarPolicy` | Core | 49 | `invite_team_members`, `manage_all_data`, `manage_own_calendar` | `manage_options` | `canReadCalendar()`, `canUpdateCalendarEvent()`, `canWriteCalendar()`, `currentUserHasAnyPermission()` |
-| `MeetingPolicy` | Core | 20 | `manage_all_bookings`, `manage_all_data`, `manage_own_calendar`, `read_all_bookings` | `manage_options` | `userCanSeeAllBookings()` |
-| `PlatformPolicy` | Core | 8 | `manage_all_data` | — | — |
+| `CalendarEventPolicy` | Core | 7 | `manage_all_bookings`, `manage_all_data`, `manage_other_calendars`, `read_other_calendars` | — | `currentUserHasAnyPermission()` |
+| `CalendarPolicy` | Core | 50 | `invite_team_members`, `manage_all_data`, `manage_own_calendar` | `manage_options` | `canReadCalendar()`, `canUpdateCalendarEvent()`, `canWriteCalendar()`, `currentUserHasAnyPermission()` |
+| `MeetingPolicy` | Core | 20 | `manage_all_bookings`, `manage_all_data`, `manage_own_calendar`, `read_all_bookings` | — | `currentUserHasAnyPermission()`, `userCanSeeAllBookings()` |
+| `PlatformPolicy` | Core | 9 | `manage_all_data` | — | — |
 | `PlatformPolicy` | <span class="pro-badge">PRO</span> | 5 | `manage_all_data` | — | — |
 | `PublicPolicy` | Core | 0 | — | — | — |
 | `SettingsPolicy` | Core | 17 | `manage_all_data` | — | — |

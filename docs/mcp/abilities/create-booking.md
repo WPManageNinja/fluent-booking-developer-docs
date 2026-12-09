@@ -1,19 +1,19 @@
 ---
 title: Create booking
-description: Book a slot on an attendee's behalf. Availability is re-checked at execute time and everyone is emailed as they would be for a self-service booking. Call with dry_run first, then…
+description: Book a slot of an event type for an attendee, who is emailed a confirmation as for a self-service booking. Availability is re-checked when the booking is made. Call with dry_run f…
 outline: false
 ---
 
 # `fluent-booking/create-booking`
 
-Book a slot on an attendee's behalf. Availability is re-checked at execute time and everyone is emailed as they would be for a self-service booking. Call with dry_run first, then pass back the confirm_token AND the same parameters.
+Book a slot of an event type for an attendee, who is emailed a confirmation as for a self-service booking. Availability is re-checked when the booking is made. Call with dry_run first, then repeat the same call with the confirm_token.
 
 ## Ability
 
 - **Kind:** Tool
 - **Toolset:** `core`
 - **Edition:** Core
-- **Mode:** destructive
+- **Mode:** write
 - **Permission callback:** `PermissionGate::bookingWriteGate()`
 - **Requires:** one of `manage_own_calendar`, `manage_all_bookings`, `manage_all_data` — see [Permissions](/platform/permissions)
 - **Handler:** `BookingWriteTools::createBooking()`
@@ -24,8 +24,8 @@ Book a slot on an attendee's behalf. Availability is re-checked at execute time 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `event_id` | `integer` | Yes | The event type to book. Required. |
-| `start_time` | `string` | Yes | Local wall-clock start, Y-m-d H:i:s, read in the timezone parameter. No offset or Z suffix. Required. |
-| `timezone` | `string` | No | IANA timezone the attendee is booking in. Defaults to the site timezone. |
+| `start_time` | `string` | Yes | Start: YYYY-MM-DD HH:MM in timezone, or with an offset or Z for an exact instant. Required. |
+| `timezone` | `string` | No | IANA timezone of the attendee: start_time is read in it and their emails use it. Default: site timezone. |
 | `name` | `string` | Yes | Attendee full name. Required. |
 | `email` | `string` | Yes | Attendee email. Required. |
 | `phone` | `string` | No |  |
@@ -36,11 +36,11 @@ Book a slot on an attendee's behalf. Availability is re-checked at execute time 
 | `location_type` | `string` | No | Only when the event type offers several. get-event-types lists them. |
 | `location_description` | `string` | No | Required for phone_guest and in_person_guest: the attendee's number or address. |
 | `custom_fields` | `object` | No | Answers to the event type's booking fields, keyed by field name. |
-| `guests` | `array` | No | Additional guests. Email strings, or {name, email} objects — group events seat each guest separately and need a name. |
-| `send_notifications` | `boolean` | No | Default true. Set false to create the booking without notifying anyone — email or SMS; reminders are still scheduled. |
-| `dry_run` | `boolean` | No | Preview the booking and get a confirm_token without creating anything. |
-| `confirm_token` | `string` | No | The token from the dry run. Required to actually create the booking. |
-| `idempotency_key` | `string` | No | A unique key, so a retry after a timeout returns the first result rather than booking twice. |
+| `guests` | `array` | No | Extra guests: emails, or {name, email} objects. Group events need a name. |
+| `send_notifications` | `boolean` | No | Default true. false sends no email or SMS now; reminders are still scheduled. |
+| `dry_run` | `boolean` | No | Preview only; returns a confirm_token. |
+| `confirm_token` | `string` | No | From the dry run. Required to create the booking. |
+| `idempotency_key` | `string` | No | Your unique key: a retry with it returns the first result, not a second booking. |
 
 ## Example call
 

@@ -23,7 +23,7 @@ A week's booking numbers, with the comparison and the caveats that make them tru
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `from` | `string` | No | Y-m-d, start of the period. Defaults to the last 7 days. |
+| `from` | `string` | No | YYYY-MM-DD, first day of the period. Defaults to the last 7 days. |
 | `to` | `string` | No |  |
 
 ## Example call

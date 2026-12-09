@@ -7,29 +7,34 @@ description: Filters affecting calendar / event creation, validation, options, a
 
 Filters affecting calendar / event creation, validation, options, and sharing settings.
 
-17 unique filter hooks currently map to this category, across 18 call sites.
+22 unique filter hooks currently map to this category, across 23 call sites.
 
 ## Hook Inventory
 
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
-| [`fluent_booking/auto_create_calendar`](#fluentbookingautocreatecalendar) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:590` |
-| [`fluent_booking/calendar_event_options`](#fluentbookingcalendareventoptions) | Core | 1 | `fluent-booking/app/Services/CalendarService.php:388` |
-| [`fluent_booking/calendar_event_setting_menu_items`](#fluentbookingcalendareventsettingmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:779` |
-| [`fluent_booking/calendar_options_by_title`](#fluentbookingcalendaroptionsbytitle) | Core | 1 | `fluent-booking/app/Services/CalendarService.php:472` |
-| [`fluent_booking/calendar_setting_menu_items`](#fluentbookingcalendarsettingmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:953` |
-| [`fluent_booking/calendar/sharing_settings`](#fluentbookingcalendarsharingsettings) | Core | 1 | `fluent-booking/app/Services/LandingPage/LandingPageHelper.php:23` |
-| [`fluent_booking/create_calendar_event_data`](#fluentbookingcreatecalendareventdata) | Core | 2 | `fluent-booking/app/Http/Controllers/CalendarController.php:447` |
-| [`fluent_booking/create_calendar_event_validation_rule`](#fluentbookingcreatecalendareventvalidationrule) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:701` |
-| [`fluent_booking/create_calendar_validation_rule`](#fluentbookingcreatecalendarvalidationrule) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:296` |
-| [`fluent_booking/event_colors`](#fluentbookingeventcolors) | Core | 1 | `fluent-booking/app/Services/Helper.php:1300` |
-| [`fluent_booking/event_landing_page_vars`](#fluentbookingeventlandingpagevars) | Core | 1 | `fluent-booking/app/Services/LandingPage/LandingPageHandler.php:274` |
-| [`fluent_booking/event_payment_settings_defaults`](#fluentbookingeventpaymentsettingsdefaults) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:1199` |
-| [`fluent_booking/event_short_description`](#fluentbookingeventshortdescription) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:100` |
-| [`fluent_booking/event_short_description_length`](#fluentbookingeventshortdescriptionlength) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:96` |
-| [`fluent_booking/exporting_calendar_data_json`](#fluentbookingexportingcalendardatajson) | Core | 1 | `fluent-booking/app/Hooks/Handlers/DataExporter.php:172` |
-| [`fluent_booking/get_calendar_event_settings`](#fluentbookinggetcalendareventsettings) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:614` |
-| [`fluent_booking/get_event_payment_settings`](#fluentbookinggeteventpaymentsettings) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:1207` |
+| [`fluent_booking/auto_create_calendar`](#fluentbookingautocreatecalendar) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:618` |
+| [`fluent_booking/calendar_event_options`](#fluentbookingcalendareventoptions) | Core | 1 | `fluent-booking/app/Services/CalendarService.php:559` |
+| [`fluent_booking/calendar_event_setting_menu_items`](#fluentbookingcalendareventsettingmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:807` |
+| [`fluent_booking/calendar_options_by_title`](#fluentbookingcalendaroptionsbytitle) | Core | 1 | `fluent-booking/app/Services/CalendarService.php:643` |
+| [`fluent_booking/calendar_setting_menu_items`](#fluentbookingcalendarsettingmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:981` |
+| [`fluent_booking/calendar/sharing_settings`](#fluentbookingcalendarsharingsettings) | Core | 1 | `fluent-booking/app/Services/LandingPage/LandingPageHelper.php:24` |
+| [`fluent_booking/create_calendar_event_data`](#fluentbookingcreatecalendareventdata) | Core | 2 | `fluent-booking/app/Http/Controllers/CalendarController.php:462` |
+| [`fluent_booking/create_calendar_event_validation_rule`](#fluentbookingcreatecalendareventvalidationrule) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:808` |
+| [`fluent_booking/create_calendar_validation_rule`](#fluentbookingcreatecalendarvalidationrule) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:299` |
+| [`fluent_booking/event_colors`](#fluentbookingeventcolors) | Core | 1 | `fluent-booking/app/Services/Helper.php:1476` |
+| [`fluent_booking/event_landing_page_vars`](#fluentbookingeventlandingpagevars) | Core | 1 | `fluent-booking/app/Services/LandingPage/LandingPageHandler.php:276` |
+| [`fluent_booking/event_payment_settings_defaults`](#fluentbookingeventpaymentsettingsdefaults) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:1220` |
+| [`fluent_booking/event_short_description`](#fluentbookingeventshortdescription) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:113` |
+| [`fluent_booking/event_short_description_length`](#fluentbookingeventshortdescriptionlength) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:109` |
+| [`fluent_booking/exporting_calendar_data_json`](#fluentbookingexportingcalendardatajson) | Core | 1 | `fluent-booking/app/Hooks/Handlers/DataExporter.php:173` |
+| [`fluent_booking/get_calendar_event_settings`](#fluentbookinggetcalendareventsettings) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:672` |
+| [`fluent_booking/get_event_payment_settings`](#fluentbookinggeteventpaymentsettings) | Core | 1 | `fluent-booking/app/Models/CalendarSlot.php:1228` |
+| [`fluent_booking/public_event_settings_keys`](#fluentbookingpubliceventsettingskeys) | Core | 1 | `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:1113` |
+| [`fluent_booking/public_event_vars`](#fluentbookingpubliceventvars) | Core | 1 | `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:1095` |
+| [`fluent_booking/slot_slug`](#fluentbookingslotslug) | Core | 1 | `fluent-booking/app/Services/Helper.php:1127` |
+| [`fluent_booking/update_event_details_validation_rule`](#fluentbookingupdateeventdetailsvalidationrule) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarController.php:948` |
+| [`fluent_booking/update_recurring_settings_validation_rule`](#fluentbookingupdaterecurringsettingsvalidationrule) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/CalendarController.php:218` |
 
 <a id="fluentbookingautocreatecalendar"></a>
 
@@ -41,7 +46,7 @@ Filters affecting calendar / event creation, validation, options, and sharing se
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:590`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:618`
 
 **Example**
 
@@ -61,7 +66,7 @@ add_filter('fluent_booking/auto_create_calendar', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/CalendarService.php:388`
+- `fluent-booking/app/Services/CalendarService.php:559`
 
 **Example**
 
@@ -81,7 +86,7 @@ add_filter('fluent_booking/calendar_event_options', function ($value, ...$rest) 
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:779`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:807`
 
 **Example**
 
@@ -101,7 +106,7 @@ add_filter('fluent_booking/calendar_event_setting_menu_items', function ($value,
 
 **Source locations**
 
-- `fluent-booking/app/Services/CalendarService.php:472`
+- `fluent-booking/app/Services/CalendarService.php:643`
 
 **Example**
 
@@ -121,7 +126,7 @@ add_filter('fluent_booking/calendar_options_by_title', function ($value, ...$res
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:953`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:981`
 
 **Example**
 
@@ -141,7 +146,7 @@ add_filter('fluent_booking/calendar_setting_menu_items', function ($value, ...$r
 
 **Source locations**
 
-- `fluent-booking/app/Services/LandingPage/LandingPageHelper.php:23`
+- `fluent-booking/app/Services/LandingPage/LandingPageHelper.php:24`
 
 **Example**
 
@@ -161,8 +166,8 @@ add_filter('fluent_booking/calendar/sharing_settings', function ($value, ...$res
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:447`
-- `fluent-booking/app/Http/Controllers/CalendarController.php:761`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:462`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:890`
 
 **Example**
 
@@ -182,7 +187,7 @@ add_filter('fluent_booking/create_calendar_event_data', function ($value, ...$re
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:701`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:808`
 
 **Example**
 
@@ -202,7 +207,7 @@ add_filter('fluent_booking/create_calendar_event_validation_rule', function ($va
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:296`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:299`
 
 **Example**
 
@@ -222,7 +227,7 @@ add_filter('fluent_booking/create_calendar_validation_rule', function ($value, .
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:1300`
+- `fluent-booking/app/Services/Helper.php:1476`
 
 **Example**
 
@@ -242,7 +247,7 @@ add_filter('fluent_booking/event_colors', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/LandingPage/LandingPageHandler.php:274`
+- `fluent-booking/app/Services/LandingPage/LandingPageHandler.php:276`
 
 **Example**
 
@@ -262,7 +267,7 @@ add_filter('fluent_booking/event_landing_page_vars', function ($value, ...$rest)
 
 **Source locations**
 
-- `fluent-booking/app/Models/CalendarSlot.php:1199`
+- `fluent-booking/app/Models/CalendarSlot.php:1220`
 
 **Example**
 
@@ -282,7 +287,7 @@ add_filter('fluent_booking/event_payment_settings_defaults', function ($value, .
 
 **Source locations**
 
-- `fluent-booking/app/Models/CalendarSlot.php:100`
+- `fluent-booking/app/Models/CalendarSlot.php:113`
 
 **Example**
 
@@ -302,7 +307,7 @@ add_filter('fluent_booking/event_short_description', function ($value, ...$rest)
 
 **Source locations**
 
-- `fluent-booking/app/Models/CalendarSlot.php:96`
+- `fluent-booking/app/Models/CalendarSlot.php:109`
 
 **Example**
 
@@ -322,7 +327,7 @@ add_filter('fluent_booking/event_short_description_length', function ($value, ..
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/DataExporter.php:172`
+- `fluent-booking/app/Hooks/Handlers/DataExporter.php:173`
 
 **Example**
 
@@ -342,7 +347,7 @@ add_filter('fluent_booking/exporting_calendar_data_json', function ($value, ...$
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarController.php:614`
+- `fluent-booking/app/Http/Controllers/CalendarController.php:672`
 
 **Example**
 
@@ -362,12 +367,112 @@ add_filter('fluent_booking/get_calendar_event_settings', function ($value, ...$r
 
 **Source locations**
 
-- `fluent-booking/app/Models/CalendarSlot.php:1207`
+- `fluent-booking/app/Models/CalendarSlot.php:1228`
 
 **Example**
 
 ```php
 add_filter('fluent_booking/get_event_payment_settings', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingpubliceventsettingskeys"></a>
+
+## `fluent_booking/public_event_settings_keys`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:1113`
+
+**Example**
+
+```php
+add_filter('fluent_booking/public_event_settings_keys', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingpubliceventvars"></a>
+
+## `fluent_booking/public_event_vars`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:1095`
+
+**Example**
+
+```php
+add_filter('fluent_booking/public_event_vars', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingslotslug"></a>
+
+## `fluent_booking/slot_slug`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Services/Helper.php:1127`
+
+**Example**
+
+```php
+add_filter('fluent_booking/slot_slug', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingupdateeventdetailsvalidationrule"></a>
+
+## `fluent_booking/update_event_details_validation_rule`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Http/Controllers/CalendarController.php:948`
+
+**Example**
+
+```php
+add_filter('fluent_booking/update_event_details_validation_rule', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingupdaterecurringsettingsvalidationrule"></a>
+
+## `fluent_booking/update_recurring_settings_validation_rule`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Http/Controllers/CalendarController.php:218`
+
+**Example**
+
+```php
+add_filter('fluent_booking/update_recurring_settings_validation_rule', function ($value, ...$rest) {
     return $value;
 }, 10, 1 + count($rest ?? []));
 ```

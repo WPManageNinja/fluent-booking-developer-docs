@@ -24,8 +24,8 @@ Explain why an event type is or is not offering slots. Returns every rule that c
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `event_id` | `integer` | Yes | The event type to investigate. |
-| `from` | `string` | No | First date to investigate, Y-m-d. Defaults to today. |
-| `to` | `string` | No | Last date to investigate, Y-m-d. Defaults to 14 days out; 62 days maximum. |
+| `from` | `string` | No | First day to investigate, YYYY-MM-DD. Defaults to today. |
+| `to` | `string` | No | Last day to investigate, YYYY-MM-DD. Defaults to 13 days after from; the range is 62 days at most. |
 | `timezone` | `string` | No | IANA timezone the dates are interpreted in. |
 | `host_id` | `integer` | No | Investigate one host on a team event. |
 

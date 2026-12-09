@@ -19,7 +19,7 @@
         "tags": [
           "Settings"
         ],
-        "description": "Handler: `McpController@updateSettings`. Source: `fluent-booking/app/Http/Routes/api.php:122`.",
+        "description": "Handler: `McpController@updateSettings`. Source: `fluent-booking/app/Http/Routes/api.php:124`.",
         "parameters": [],
         "security": [
           {

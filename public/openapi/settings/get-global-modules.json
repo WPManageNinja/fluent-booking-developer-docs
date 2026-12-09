@@ -19,7 +19,7 @@
         "tags": [
           "Settings"
         ],
-        "description": "Handler: `SettingsController@getGlobalModules`. Source: `fluent-booking/app/Http/Routes/api.php:107`.",
+        "description": "Handler: `SettingsController@getGlobalModules`. Source: `fluent-booking/app/Http/Routes/api.php:109`.",
         "parameters": [],
         "security": [
           {

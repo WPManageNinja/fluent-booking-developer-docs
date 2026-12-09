@@ -14,14 +14,14 @@ Filters over permission sets, capability checks, team membership, and access mes
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
 | [`fluent_booking/can_manage_platform`](#fluentbookingcanmanageplatform) | Core + <span class="pro-badge">PRO</span> | 2 | `fluent-booking/app/Http/Policies/PlatformPolicy.php:34` |
-| [`fluent_booking/has_all_calendar_access`](#fluentbookinghasallcalendaraccess) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:63` |
-| [`fluent_booking/has_calendar_access`](#fluentbookinghascalendaraccess) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:177` |
-| [`fluent_booking/is_super_user`](#fluentbookingissuperuser) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:46` |
-| [`fluent_booking/menu_capability`](#fluentbookingmenucapability) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:373` |
+| [`fluent_booking/has_all_calendar_access`](#fluentbookinghasallcalendaraccess) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:82` |
+| [`fluent_booking/has_calendar_access`](#fluentbookinghascalendaraccess) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:214` |
+| [`fluent_booking/is_super_user`](#fluentbookingissuperuser) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:49` |
+| [`fluent_booking/menu_capability`](#fluentbookingmenucapability) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:441` |
 | [`fluent_booking/no_permission_message`](#fluentbookingnopermissionmessage) | <span class="pro-badge">PRO</span> | 2 | `fluent-booking-pro/app/Hooks/Handlers/FrontendRenderer.php:96` |
-| [`fluent_booking/pre_user_permissions`](#fluentbookingpreuserpermissions) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:251` |
-| [`fluent_booking/team_member_user_ids`](#fluentbookingteammemberuserids) | Core + <span class="pro-badge">PRO</span> | 3 | `fluent-booking/app/Services/PermissionManager.php:168` |
-| [`fluent_booking/user_permissions`](#fluentbookinguserpermissions) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:282` |
+| [`fluent_booking/pre_user_permissions`](#fluentbookingpreuserpermissions) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:319` |
+| [`fluent_booking/team_member_user_ids`](#fluentbookingteammemberuserids) | Core + <span class="pro-badge">PRO</span> | 3 | `fluent-booking/app/Services/PermissionManager.php:205` |
+| [`fluent_booking/user_permissions`](#fluentbookinguserpermissions) | Core | 1 | `fluent-booking/app/Services/PermissionManager.php:350` |
 
 <a id="fluentbookingcanmanageplatform"></a>
 
@@ -54,7 +54,7 @@ add_filter('fluent_booking/can_manage_platform', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:63`
+- `fluent-booking/app/Services/PermissionManager.php:82`
 
 **Example**
 
@@ -74,7 +74,7 @@ add_filter('fluent_booking/has_all_calendar_access', function ($value, ...$rest)
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:177`
+- `fluent-booking/app/Services/PermissionManager.php:214`
 
 **Example**
 
@@ -94,7 +94,7 @@ add_filter('fluent_booking/has_calendar_access', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:46`
+- `fluent-booking/app/Services/PermissionManager.php:49`
 
 **Example**
 
@@ -114,7 +114,7 @@ add_filter('fluent_booking/is_super_user', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:373`
+- `fluent-booking/app/Services/PermissionManager.php:441`
 
 **Example**
 
@@ -155,7 +155,7 @@ add_filter('fluent_booking/no_permission_message', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:251`
+- `fluent-booking/app/Services/PermissionManager.php:319`
 
 **Example**
 
@@ -175,7 +175,7 @@ add_filter('fluent_booking/pre_user_permissions', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:168`
+- `fluent-booking/app/Services/PermissionManager.php:205`
 - `fluent-booking-pro/app/Http/Controllers/TeamController.php:28`
 - `fluent-booking-pro/app/Services/TeamMembers.php:21`
 
@@ -197,7 +197,7 @@ add_filter('fluent_booking/team_member_user_ids', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/PermissionManager.php:282`
+- `fluent-booking/app/Services/PermissionManager.php:350`
 
 **Example**
 

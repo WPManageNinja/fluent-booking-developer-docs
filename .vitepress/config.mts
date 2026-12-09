@@ -84,6 +84,7 @@ const actionHookPages = [
   { text: 'Admin & Settings', link: '/hooks/actions/admin-and-settings' },
   { text: 'Payments & Orders', link: '/hooks/actions/payments-and-orders' },
   { text: 'Coupons', link: '/hooks/actions/coupons' },
+  { text: 'MCP Server', link: '/hooks/actions/mcp-server' },
   { text: 'Miscellaneous', link: '/hooks/actions/miscellaneous' },
 ]
 
@@ -95,6 +96,9 @@ const filterHookPages = [
   { text: 'Admin & Configuration', link: '/hooks/filters/admin-and-configuration' },
   { text: 'Permissions & Access', link: '/hooks/filters/permissions-and-access' },
   { text: 'Spam Protection & Captcha', link: '/hooks/filters/spam-protection' },
+  { text: 'Security & Network', link: '/hooks/filters/security-and-network' },
+  { text: 'Notifications & Email', link: '/hooks/filters/notifications-and-email' },
+  { text: 'MCP Server', link: '/hooks/filters/mcp-server' },
   { text: 'Payments & Advanced', link: '/hooks/filters/payments-and-advanced' },
   { text: 'Integrations', link: '/hooks/filters/integrations' },
   { text: 'Miscellaneous', link: '/hooks/filters/miscellaneous' },
