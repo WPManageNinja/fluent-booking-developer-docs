@@ -24,5 +24,6 @@ These routes are registered with: `CalendarPolicy`.
 | `DELETE` | `/calendars/{id}` | Core | [Delete Calendar](/rest-api/operations/calendars/delete-calendar) | `CalendarController@deleteCalendar` |
 | `POST` | `/calendars/{id}/events` | Core | [Create Calendar Event](/rest-api/operations/calendars/create-calendar-event) | `CalendarController@createCalendarEvent` |
 | `GET` | `/calendars/{id}/event-schema` | Core | [Get Event Schema](/rest-api/operations/calendars/get-event-schema) | `CalendarController@getEventSchema` |
+| `POST` | `/calendars/{id}/slug` | Core | [Update Calendar Slug](/rest-api/operations/calendars/update-calendar-slug) | `CalendarController@updateCalendarSlug` |
 | `POST` | `/calendars/{id}/event-order` | Core | [Save Calendar Event Order](/rest-api/operations/calendars/save-calendar-event-order) | `CalendarController@saveCalendarEventOrder` |
 | `POST` | `/calendars/{id}/clone-event/{event_id}` | Core | [Clone Calendar Event](/rest-api/operations/calendars/clone-calendar-event) | `CalendarController@cloneCalendarEvent` |

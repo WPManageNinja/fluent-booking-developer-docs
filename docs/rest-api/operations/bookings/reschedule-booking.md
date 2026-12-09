@@ -11,7 +11,7 @@ aside: false
 - **Path:** `/bookings/reschedule/{event_id}/{id}`
 - **Edition:** Core
 - **Controller:** `BookingController@rescheduleBooking`
-- **Route source:** `fluent-booking/app/Http/Routes/api.php:70`
+- **Route source:** `fluent-booking/app/Http/Routes/api.php:72`
 - **Policy:** `CalendarEventPolicy`
 
 <OAOperation operationId="rescheduleBooking" specUrl="/openapi/public/bookings/reschedule-booking.json" />

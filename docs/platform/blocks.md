@@ -20,7 +20,7 @@ FluentBooking registers its editor blocks with `register_block_type()` and rende
 
 - **Edition:** Core
 - **Render callback:** `fcalRenderBookingManagementBlock()`
-- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:186`
+- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:187`
 
 | Attribute | Type | Default |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ FluentBooking registers its editor blocks with `register_block_type()` and rende
 
 - **Edition:** Core
 - **Render callback:** `fcalRenderBlock()`
-- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:89`
+- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:90`
 
 | Attribute | Type | Default |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ FluentBooking registers its editor blocks with `register_block_type()` and rende
 
 - **Edition:** Core
 - **Render callback:** `fcalRenderCalendarManagementBlock()`
-- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:155`
+- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:156`
 
 | Attribute | Type | Default |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ FluentBooking registers its editor blocks with `register_block_type()` and rende
 
 - **Edition:** Core
 - **Render callback:** `fcalRenderTeamManagementBlock()`
-- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:132`
+- **Source:** `fluent-booking/app/Hooks/Handlers/BlockEditorHandler.php:133`
 
 | Attribute | Type | Default |
 | --- | --- | --- |

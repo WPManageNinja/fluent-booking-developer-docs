@@ -19,7 +19,7 @@
         "tags": [
           "Event Availability"
         ],
-        "description": "Handler: `CalendarController@getAvailabilitySettings`. Source: `fluent-booking/app/Http/Routes/api.php:36`.",
+        "description": "Handler: `CalendarController@getAvailabilitySettings`. Source: `fluent-booking/app/Http/Routes/api.php:38`.",
         "parameters": [
           {
             "name": "id",

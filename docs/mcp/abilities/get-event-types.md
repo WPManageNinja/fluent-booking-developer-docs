@@ -25,7 +25,7 @@ List bookable event types, or pass event_id for one event's full configuration: 
 | --- | --- | --- | --- |
 | `event_id` | `integer` | No | Return this one event type in full instead of a list. |
 | `calendar_id` | `integer` | No |  |
-| `host_id` | `integer` | No | The host who OWNS the event type. Note this is not the same as list-bookings' host_id, which matches the host on a booking. |
+| `host_id` | `integer` | No | The host who owns the event type. (list-bookings host_id is the host on a booking.) |
 | `event_type` | `string` | No |  |
 | `status` | `string` | No |  One of: `active`, `draft`. |
 | `search` | `string` | No |  |

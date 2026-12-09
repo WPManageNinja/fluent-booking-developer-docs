@@ -19,7 +19,7 @@
         "tags": [
           "Event Integrations"
         ],
-        "description": "Handler: `CalendarIntegrationController@createCrmTaxonomy`. Source: `fluent-booking/app/Http/Routes/api.php:157`.",
+        "description": "Handler: `CalendarIntegrationController@createCrmTaxonomy`. Source: `fluent-booking/app/Http/Routes/api.php:160`.",
         "parameters": [
           {
             "name": "id",

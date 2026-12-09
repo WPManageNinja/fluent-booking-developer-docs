@@ -19,7 +19,7 @@
         "tags": [
           "Reports"
         ],
-        "description": "Handler: `ReportController@getActivities`. Source: `fluent-booking/app/Http/Routes/api.php:143`.",
+        "description": "Handler: `ReportController@getActivities`. Source: `fluent-booking/app/Http/Routes/api.php:146`.",
         "parameters": [],
         "security": [
           {

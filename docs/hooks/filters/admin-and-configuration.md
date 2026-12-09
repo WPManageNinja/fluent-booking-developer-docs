@@ -7,33 +7,44 @@ description: Filters affecting admin UI, menu items, dashboard widgets, and glob
 
 Filters affecting admin UI, menu items, dashboard widgets, and global defaults.
 
-22 unique filter hooks currently map to this category, across 23 call sites.
+33 unique filter hooks currently map to this category, across 34 call sites.
 
 ## Hook Inventory
 
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
-| [`fluent_booking/admin_base_url`](#fluentbookingadminbaseurl) | Core | 1 | `fluent-booking/app/Services/Helper.php:717` |
-| [`fluent_booking/admin_menu_items`](#fluentbookingadminmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:273` |
-| [`fluent_booking/admin_portal_vars`](#fluentbookingadminportalvars) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:277` |
-| [`fluent_booking/admin_vars`](#fluentbookingadminvars) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:489` |
-| [`fluent_booking/asset_listed_slugs`](#fluentbookingassetlistedslugs) | Core | 2 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:333` |
-| [`fluent_booking/backend_sanitized_values`](#fluentbookingbackendsanitizedvalues) | Core | 1 | `fluent-booking/app/Services/Helper.php:1269` |
-| [`fluent_booking/dashboard_notices`](#fluentbookingdashboardnotices) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:542` |
-| [`fluent_booking/dashboard_widgets`](#fluentbookingdashboardwidgets) | Core | 1 | `fluent-booking/app/Http/Controllers/ReportController.php:95` |
-| [`fluent_booking/data_export_limit`](#fluentbookingdataexportlimit) | Core | 1 | `fluent-booking/app/Http/Controllers/SchedulesController.php:59` |
-| [`fluent_booking/default_booking_filters`](#fluentbookingdefaultbookingfilters) | Core | 1 | `fluent-booking/app/Services/Helper.php:2296` |
+| [`fluent_booking/admin_base_url`](#fluentbookingadminbaseurl) | Core | 1 | `fluent-booking/app/Services/Helper.php:813` |
+| [`fluent_booking/admin_menu_items`](#fluentbookingadminmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:280` |
+| [`fluent_booking/admin_portal_vars`](#fluentbookingadminportalvars) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:284` |
+| [`fluent_booking/admin_vars`](#fluentbookingadminvars) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:503` |
+| [`fluent_booking/allow_share_stats`](#fluentbookingallowsharestats) | Core | 1 | `fluent-booking/app/Hooks/Scheduler/DailyScheduler.php:71` |
+| [`fluent_booking/asset_listed_slugs`](#fluentbookingassetlistedslugs) | Core | 2 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:340` |
+| [`fluent_booking/backend_sanitized_values`](#fluentbookingbackendsanitizedvalues) | Core | 1 | `fluent-booking/app/Services/Helper.php:1403` |
+| [`fluent_booking/dashboard_notices`](#fluentbookingdashboardnotices) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:569` |
+| [`fluent_booking/dashboard_widgets`](#fluentbookingdashboardwidgets) | Core | 1 | `fluent-booking/app/Http/Controllers/ReportController.php:96` |
+| [`fluent_booking/data_export_limit`](#fluentbookingdataexportlimit) | Core | 1 | `fluent-booking/app/Http/Controllers/SchedulesController.php:61` |
+| [`fluent_booking/default_booking_filters`](#fluentbookingdefaultbookingfilters) | Core | 1 | `fluent-booking/app/Services/Helper.php:2606` |
 | [`fluent_booking/default_coupon_data`](#fluentbookingdefaultcoupondata) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Modules/Coupon/CouponService.php:11` |
 | [`fluent_booking/default_currency_settings`](#fluentbookingdefaultcurrencysettings) | Core | 1 | `fluent-booking/app/Services/CurrenciesHelper.php:21` |
-| [`fluent_booking/default_email_notification_settings`](#fluentbookingdefaultemailnotificationsettings) | Core | 1 | `fluent-booking/app/Services/Helper.php:1765` |
-| [`fluent_booking/default_paginations`](#fluentbookingdefaultpaginations) | Core | 1 | `fluent-booking/app/Services/Helper.php:2306` |
-| [`fluent_booking/default_sms_notification_settings`](#fluentbookingdefaultsmsnotificationsettings) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Twilio/TwilioHelper.php:124` |
-| [`fluent_booking/default_terms_and_conditions`](#fluentbookingdefaulttermsandconditions) | Core | 1 | `fluent-booking/app/Services/Helper.php:1754` |
-| [`fluent_booking/editor_shortcodes_groups`](#fluentbookingeditorshortcodesgroups) | Core | 1 | `fluent-booking/app/Services/Helper.php:2099` |
-| [`fluent_booking/general_settings`](#fluentbookinggeneralsettings) | Core | 1 | `fluent-booking/app/Http/Controllers/SettingsController.php:93` |
-| [`fluent_booking/get_features`](#fluentbookinggetfeatures) | Core | 1 | `fluent-booking/app/Services/Helper.php:2429` |
+| [`fluent_booking/default_email_notification_settings`](#fluentbookingdefaultemailnotificationsettings) | Core | 1 | `fluent-booking/app/Services/Helper.php:1986` |
+| [`fluent_booking/default_paginations`](#fluentbookingdefaultpaginations) | Core | 1 | `fluent-booking/app/Services/Helper.php:2616` |
+| [`fluent_booking/default_sms_notification_settings`](#fluentbookingdefaultsmsnotificationsettings) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Twilio/TwilioHelper.php:139` |
+| [`fluent_booking/default_terms_and_conditions`](#fluentbookingdefaulttermsandconditions) | Core | 1 | `fluent-booking/app/Services/Helper.php:1930` |
+| [`fluent_booking/editor_shortcodes_groups`](#fluentbookingeditorshortcodesgroups) | Core | 1 | `fluent-booking/app/Services/Helper.php:2356` |
+| [`fluent_booking/general_settings`](#fluentbookinggeneralsettings) | Core | 1 | `fluent-booking/app/Http/Controllers/SettingsController.php:92` |
+| [`fluent_booking/get_features`](#fluentbookinggetfeatures) | Core | 1 | `fluent-booking/app/Services/Helper.php:2739` |
 | [`fluent_booking/get_general_integration_feed_`](#fluentbookinggetgeneralintegrationfeed) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:293` |
+| [`fluent_booking/global_modules`](#fluentbookingglobalmodules) | Core | 1 | `fluent-booking/app/Services/GlobalModules/GlobalModules.php:36` |
 | [`fluent_booking/integrations_menu_items`](#fluentbookingintegrationsmenuitems) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:55` |
+| [`fluent_booking/license_grace_period_days`](#fluentbookinglicensegraceperioddays) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/LicenseController.php:137` |
+| [`fluent_booking/max_per_page`](#fluentbookingmaxperpage) | Core | 1 | `fluent-booking/app/Services/Helper.php:2854` |
+| [`fluent_booking/optin_enabled`](#fluentbookingoptinenabled) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:169` |
+| [`fluent_booking/pro_upgrade_base_url`](#fluentbookingproupgradebaseurl) | Core | 1 | `fluent-booking/app/Services/Helper.php:838` |
+| [`fluent_booking/render_top_menu_bar`](#fluentbookingrendertopmenubar) | Core | 1 | `fluent-booking/app/Views/admin/menu.php:25` |
+| [`fluent_booking/settings_menu_items`](#fluentbookingsettingsmenuitems) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:653` |
+| [`fluent_booking/share_stats_data`](#fluentbookingsharestatsdata) | Core | 1 | `fluent-booking/app/Hooks/Scheduler/DailyScheduler.php:100` |
+| [`fluent_booking/supported_featured`](#fluentbookingsupportedfeatured) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:555` |
+| [`fluent_booking/title_suffix`](#fluentbookingtitlesuffix) | Core | 1 | `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:517` |
 | [`fluent_cart/admin_base_url`](#fluentcartadminbaseurl) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentCart/CustomerProfileService.php:69` |
 
 <a id="fluentbookingadminbaseurl"></a>
@@ -46,7 +57,7 @@ Filters affecting admin UI, menu items, dashboard widgets, and global defaults.
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:717`
+- `fluent-booking/app/Services/Helper.php:813`
 
 **Example**
 
@@ -66,7 +77,7 @@ add_filter('fluent_booking/admin_base_url', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:273`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:280`
 
 **Example**
 
@@ -86,7 +97,7 @@ add_filter('fluent_booking/admin_menu_items', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:277`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:284`
 
 **Example**
 
@@ -106,12 +117,32 @@ add_filter('fluent_booking/admin_portal_vars', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:489`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:503`
 
 **Example**
 
 ```php
 add_filter('fluent_booking/admin_vars', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingallowsharestats"></a>
+
+## `fluent_booking/allow_share_stats`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Scheduler/DailyScheduler.php:71`
+
+**Example**
+
+```php
+add_filter('fluent_booking/allow_share_stats', function ($value, ...$rest) {
     return $value;
 }, 10, 1 + count($rest ?? []));
 ```
@@ -126,8 +157,8 @@ add_filter('fluent_booking/admin_vars', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:333`
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:374`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:340`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:382`
 
 **Example**
 
@@ -147,7 +178,7 @@ add_filter('fluent_booking/asset_listed_slugs', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:1269`
+- `fluent-booking/app/Services/Helper.php:1403`
 
 **Example**
 
@@ -167,7 +198,7 @@ add_filter('fluent_booking/backend_sanitized_values', function ($value, ...$rest
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:542`
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:569`
 
 **Example**
 
@@ -187,7 +218,7 @@ add_filter('fluent_booking/dashboard_notices', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/ReportController.php:95`
+- `fluent-booking/app/Http/Controllers/ReportController.php:96`
 
 **Example**
 
@@ -207,7 +238,7 @@ add_filter('fluent_booking/dashboard_widgets', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/SchedulesController.php:59`
+- `fluent-booking/app/Http/Controllers/SchedulesController.php:61`
 
 **Example**
 
@@ -227,7 +258,7 @@ add_filter('fluent_booking/data_export_limit', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:2296`
+- `fluent-booking/app/Services/Helper.php:2606`
 
 **Example**
 
@@ -287,7 +318,7 @@ add_filter('fluent_booking/default_currency_settings', function ($value, ...$res
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:1765`
+- `fluent-booking/app/Services/Helper.php:1986`
 
 **Example**
 
@@ -307,7 +338,7 @@ add_filter('fluent_booking/default_email_notification_settings', function ($valu
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:2306`
+- `fluent-booking/app/Services/Helper.php:2616`
 
 **Example**
 
@@ -327,7 +358,7 @@ add_filter('fluent_booking/default_paginations', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/Twilio/TwilioHelper.php:124`
+- `fluent-booking-pro/app/Services/Integrations/Twilio/TwilioHelper.php:139`
 
 **Example**
 
@@ -347,7 +378,7 @@ add_filter('fluent_booking/default_sms_notification_settings', function ($value,
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:1754`
+- `fluent-booking/app/Services/Helper.php:1930`
 
 **Example**
 
@@ -367,7 +398,7 @@ add_filter('fluent_booking/default_terms_and_conditions', function ($value, ...$
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:2099`
+- `fluent-booking/app/Services/Helper.php:2356`
 
 **Example**
 
@@ -387,7 +418,7 @@ add_filter('fluent_booking/editor_shortcodes_groups', function ($value, ...$rest
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/SettingsController.php:93`
+- `fluent-booking/app/Http/Controllers/SettingsController.php:92`
 
 **Example**
 
@@ -407,7 +438,7 @@ add_filter('fluent_booking/general_settings', function ($value, ...$rest) {
 
 **Source locations**
 
-- `fluent-booking/app/Services/Helper.php:2429`
+- `fluent-booking/app/Services/Helper.php:2739`
 
 **Example**
 
@@ -437,6 +468,26 @@ add_filter('fluent_booking/get_general_integration_feed_', function ($value, ...
 }, 10, 1 + count($rest ?? []));
 ```
 
+<a id="fluentbookingglobalmodules"></a>
+
+## `fluent_booking/global_modules`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Services/GlobalModules/GlobalModules.php:36`
+
+**Example**
+
+```php
+add_filter('fluent_booking/global_modules', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
 <a id="fluentbookingintegrationsmenuitems"></a>
 
 ## `fluent_booking/integrations_menu_items`
@@ -453,6 +504,186 @@ add_filter('fluent_booking/get_general_integration_feed_', function ($value, ...
 
 ```php
 add_filter('fluent_booking/integrations_menu_items', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookinglicensegraceperioddays"></a>
+
+## `fluent_booking/license_grace_period_days`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Http/Controllers/LicenseController.php:137`
+
+**Example**
+
+```php
+add_filter('fluent_booking/license_grace_period_days', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingmaxperpage"></a>
+
+## `fluent_booking/max_per_page`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Services/Helper.php:2854`
+
+**Example**
+
+```php
+add_filter('fluent_booking/max_per_page', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingoptinenabled"></a>
+
+## `fluent_booking/optin_enabled`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:169`
+
+**Example**
+
+```php
+add_filter('fluent_booking/optin_enabled', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingproupgradebaseurl"></a>
+
+## `fluent_booking/pro_upgrade_base_url`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Services/Helper.php:838`
+
+**Example**
+
+```php
+add_filter('fluent_booking/pro_upgrade_base_url', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingrendertopmenubar"></a>
+
+## `fluent_booking/render_top_menu_bar`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Views/admin/menu.php:25`
+
+**Example**
+
+```php
+add_filter('fluent_booking/render_top_menu_bar', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingsettingsmenuitems"></a>
+
+## `fluent_booking/settings_menu_items`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:653`
+
+**Example**
+
+```php
+add_filter('fluent_booking/settings_menu_items', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingsharestatsdata"></a>
+
+## `fluent_booking/share_stats_data`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Scheduler/DailyScheduler.php:100`
+
+**Example**
+
+```php
+add_filter('fluent_booking/share_stats_data', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingsupportedfeatured"></a>
+
+## `fluent_booking/supported_featured`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:555`
+
+**Example**
+
+```php
+add_filter('fluent_booking/supported_featured', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingtitlesuffix"></a>
+
+## `fluent_booking/title_suffix`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Hooks/Handlers/AdminMenuHandler.php:517`
+
+**Example**
+
+```php
+add_filter('fluent_booking/title_suffix', function ($value, ...$rest) {
     return $value;
 }, 10, 1 + count($rest ?? []));
 ```

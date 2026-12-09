@@ -11,7 +11,7 @@ aside: false
 - **Path:** `/bookings/event/{event_id}`
 - **Edition:** Core
 - **Controller:** `BookingController@getEvent`
-- **Route source:** `fluent-booking/app/Http/Routes/api.php:66`
+- **Route source:** `fluent-booking/app/Http/Routes/api.php:68`
 - **Policy:** `CalendarEventPolicy`
 
 <OAOperation operationId="getEvent" specUrl="/openapi/public/bookings/get-event.json" />

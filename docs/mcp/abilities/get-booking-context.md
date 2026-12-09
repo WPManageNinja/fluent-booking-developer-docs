@@ -1,12 +1,12 @@
 ---
 title: Get booking context
-description: Call this first. Returns who you are, what you may do, the site timezone and current time, valid enum values for every filter, headline counts, and small reference lists of hosts,…
+description: "Call this first: it returns who you are, your permissions, the site timezone and current time, calendar and event type ids, filter values and the server rules."
 outline: false
 ---
 
 # `fluent-booking/get-booking-context`
 
-Call this first. Returns who you are, what you may do, the site timezone and current time, valid enum values for every filter, headline counts, and small reference lists of hosts, calendars and event types.
+Call this first: it returns who you are, your permissions, the site timezone and current time, calendar and event type ids, filter values and the server rules.
 
 ## Ability
 
@@ -17,7 +17,7 @@ Call this first. Returns who you are, what you may do, the site timezone and cur
 - **Permission callback:** `PermissionGate::readGate()`
 - **Requires:** MCP enabled and an authenticated application password; each tool scopes its own query to what the caller may see
 - **Handler:** `ContextTools::getContext()`
-- **Source:** `fluent-booking/app/Modules/MCP/Tools/ContextTools.php:118`
+- **Source:** `fluent-booking/app/Modules/MCP/Tools/ContextTools.php:119`
 
 ## Input schema
 

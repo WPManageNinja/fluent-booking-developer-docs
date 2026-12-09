@@ -19,7 +19,7 @@
         "tags": [
           "Calendars"
         ],
-        "description": "Handler: `CalendarController@saveCalendarEventOrder`. Source: `fluent-booking/app/Http/Routes/api.php:28`.",
+        "description": "Handler: `CalendarController@saveCalendarEventOrder`. Source: `fluent-booking/app/Http/Routes/api.php:30`.",
         "parameters": [
           {
             "name": "id",

@@ -1,12 +1,12 @@
 ---
 title: Get available slots
-description: Bookable times for an event type, keyed by date in the requested timezone. Pass start_time instead of a range to check one specific slot. Uses the same engine as the public bookin…
+description: "List the bookable start times of an event type, as times of day (HH:MM) keyed by date, both in timezone. Send a date and time to create-booking as start_time with the same timezon…"
 outline: false
 ---
 
 # `fluent-booking/get-available-slots`
 
-Bookable times for an event type, keyed by date in the requested timezone. Pass start_time instead of a range to check one specific slot. Uses the same engine as the public booking page.
+List the bookable start times of an event type, as times of day (HH:MM) keyed by date, both in timezone. Send a date and time to create-booking as start_time with the same timezone. Pass start_time to check one slot.
 
 ## Ability
 
@@ -24,10 +24,10 @@ Bookable times for an event type, keyed by date in the requested timezone. Pass 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `event_id` | `integer` | Yes | The event type to check. |
-| `from` | `string` | No | First date to check, Y-m-d. Defaults to today. |
-| `to` | `string` | No | Last date to check, Y-m-d. Defaults to 14 days out; 62 days maximum. |
-| `start_time` | `string` | No | Check one slot instead of a range: Y-m-d H:i:s in the given timezone. |
-| `timezone` | `string` | No | IANA timezone the times are returned in. Defaults to the site timezone. |
+| `from` | `string` | No | First day to check, YYYY-MM-DD. Defaults to today. |
+| `to` | `string` | No | Last day to check, YYYY-MM-DD. Defaults to 13 days after from; the range is 62 days at most. |
+| `start_time` | `string` | No | Check one slot instead of a range: YYYY-MM-DD HH:MM in timezone, or with an offset or Z. |
+| `timezone` | `string` | No | IANA timezone of from, to and the returned times of day, e.g. the guest's. Default: site timezone. |
 | `duration` | `integer` | No | Minutes, for events that offer several durations. Defaults to the event default. |
 | `host_id` | `integer` | No | Restrict to one host on a team event. |
 

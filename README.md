@@ -93,7 +93,7 @@ fluent-booking-developer-docs/
 │   ├── helper-class.md           # Grouped Helper reference (curated)
 │   └── service-api.md            # Complete method index (generated)
 └── hooks/
-    ├── actions/                  # Action Hooks
+    ├── actions/                  # Action Hooks (generated)
     │   ├── index.md
     │   ├── bookings-and-scheduling.md
     │   ├── calendars-and-events.md
@@ -101,16 +101,25 @@ fluent-booking-developer-docs/
     │   ├── integrations.md
     │   ├── landing-pages-and-display.md
     │   ├── admin-and-settings.md
-    │   └── payments-and-orders.md
-    └── filters/                  # Filter Hooks
+    │   ├── payments-and-orders.md
+    │   ├── coupons.md
+    │   ├── mcp-server.md
+    │   └── miscellaneous.md
+    └── filters/                  # Filter Hooks (generated)
         ├── index.md
         ├── booking-configuration.md
         ├── calendar-and-event-settings.md
         ├── availability-and-slots.md
         ├── display-and-templates.md
         ├── admin-and-configuration.md
+        ├── permissions-and-access.md
+        ├── spam-protection.md
+        ├── security-and-network.md
+        ├── notifications-and-email.md
+        ├── mcp-server.md
         ├── payments-and-advanced.md
-        └── integrations.md
+        ├── integrations.md
+        └── miscellaneous.md
 ```
 
 ## Built With

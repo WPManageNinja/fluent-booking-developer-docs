@@ -11,7 +11,7 @@ aside: false
 - **Path:** `/schedules`
 - **Edition:** Core
 - **Controller:** `SchedulesController@index`
-- **Route source:** `fluent-booking/app/Http/Routes/api.php:74`
+- **Route source:** `fluent-booking/app/Http/Routes/api.php:76`
 - **Policy:** `MeetingPolicy`
 
 <OAOperation operationId="index" specUrl="/openapi/public/schedules/index.json" />

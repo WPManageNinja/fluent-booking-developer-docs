@@ -19,7 +19,7 @@
         "tags": [
           "Events"
         ],
-        "description": "Handler: `CalendarController@deleteCalendarEvent`. Source: `fluent-booking/app/Http/Routes/api.php:34`.",
+        "description": "Handler: `CalendarController@deleteCalendarEvent`. Source: `fluent-booking/app/Http/Routes/api.php:36`.",
         "parameters": [
           {
             "name": "id",

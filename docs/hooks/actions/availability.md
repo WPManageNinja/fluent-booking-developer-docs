@@ -13,13 +13,13 @@ Action hooks for availability-schedule creation, updates, cloning, and deletion.
 
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
-| [`fluent_booking/after_creating_schedule`](#fluentbookingaftercreatingschedule) | Core | 1 | `fluent-booking/app/Http/Controllers/BookingController.php:258` |
+| [`fluent_booking/after_creating_schedule`](#fluentbookingaftercreatingschedule) | Core | 1 | `fluent-booking/app/Http/Controllers/BookingController.php:277` |
 | [`fluent_booking/after_delete_availability_schedule`](#fluentbookingafterdeleteavailabilityschedule) | Core | 2 | `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:108` |
-| [`fluent_booking/avaibility_schedule_updated`](#fluentbookingavaibilityscheduleupdated) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:192` |
-| [`fluent_booking/availability_schedule_cloned`](#fluentbookingavailabilityschedulecloned) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:164` |
-| [`fluent_booking/availability_schedule_created`](#fluentbookingavailabilityschedulecreated) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:138` |
+| [`fluent_booking/avaibility_schedule_updated`](#fluentbookingavaibilityscheduleupdated) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:199` |
+| [`fluent_booking/availability_schedule_cloned`](#fluentbookingavailabilityschedulecloned) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:171` |
+| [`fluent_booking/availability_schedule_created`](#fluentbookingavailabilityschedulecreated) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:145` |
 | [`fluent_booking/availability_schedules`](#fluentbookingavailabilityschedules) | Core | 1 | `fluent-booking/app/Http/Controllers/AvailabilityController.php:42` |
-| [`fluent_booking/before_creating_schedule`](#fluentbookingbeforecreatingschedule) | Core | 2 | `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:862` |
+| [`fluent_booking/before_creating_schedule`](#fluentbookingbeforecreatingschedule) | Core | 2 | `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:870` |
 | [`fluent_booking/before_delete_availability_schedule`](#fluentbookingbeforedeleteavailabilityschedule) | Core | 2 | `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:106` |
 
 <a id="fluentbookingaftercreatingschedule"></a>
@@ -32,7 +32,7 @@ Action hooks for availability-schedule creation, updates, cloning, and deletion.
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/BookingController.php:258`
+- `fluent-booking/app/Http/Controllers/BookingController.php:277`
 
 **Example**
 
@@ -53,7 +53,7 @@ add_action('fluent_booking/after_creating_schedule', function (...$args) {
 **Source locations**
 
 - `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:108`
-- `fluent-booking/app/Http/Controllers/AvailabilityController.php:279`
+- `fluent-booking/app/Http/Controllers/AvailabilityController.php:306`
 
 **Example**
 
@@ -73,7 +73,7 @@ add_action('fluent_booking/after_delete_availability_schedule', function (...$ar
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/AvailabilityController.php:192`
+- `fluent-booking/app/Http/Controllers/AvailabilityController.php:199`
 
 **Example**
 
@@ -93,7 +93,7 @@ add_action('fluent_booking/avaibility_schedule_updated', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/AvailabilityController.php:164`
+- `fluent-booking/app/Http/Controllers/AvailabilityController.php:171`
 
 **Example**
 
@@ -113,7 +113,7 @@ add_action('fluent_booking/availability_schedule_cloned', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/AvailabilityController.php:138`
+- `fluent-booking/app/Http/Controllers/AvailabilityController.php:145`
 
 **Example**
 
@@ -153,8 +153,8 @@ add_action('fluent_booking/availability_schedules', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:862`
-- `fluent-booking/app/Http/Controllers/BookingController.php:253`
+- `fluent-booking/app/Hooks/Handlers/FrontEndHandler.php:870`
+- `fluent-booking/app/Http/Controllers/BookingController.php:272`
 
 **Example**
 
@@ -175,7 +175,7 @@ add_action('fluent_booking/before_creating_schedule', function (...$args) {
 **Source locations**
 
 - `fluent-booking/app/Hooks/Handlers/CleanupHandlers/CalenderCleaner.php:106`
-- `fluent-booking/app/Http/Controllers/AvailabilityController.php:275`
+- `fluent-booking/app/Http/Controllers/AvailabilityController.php:302`
 
 **Example**
 

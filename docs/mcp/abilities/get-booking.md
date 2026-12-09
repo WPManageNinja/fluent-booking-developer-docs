@@ -1,12 +1,12 @@
 ---
 title: Get booking
-description: Full detail for one booking by id or hash, including attendee contact details, location, status history and cancellation reason. Use include to add form answers, guests, hosts or…
+description: "Get one booking in full by id or hash: attendee contact details, start and end, location, status, payment status and cancellation reason. Use include to add form answers, guests,…"
 outline: false
 ---
 
 # `fluent-booking/get-booking`
 
-Full detail for one booking by id or hash, including attendee contact details, location, status history and cancellation reason. Use include to add form answers, guests, hosts or the activity timeline. include notes is a Pro section: host notes, oldest first.
+Get one booking in full by id or hash: attendee contact details, start and end, location, status, payment status and cancellation reason. Use include to add form answers, guests, hosts or the activity timeline.
 
 ## Ability
 
@@ -17,7 +17,7 @@ Full detail for one booking by id or hash, including attendee contact details, l
 - **Permission callback:** `PermissionGate::readGate()`
 - **Requires:** MCP enabled and an authenticated application password; each tool scopes its own query to what the caller may see
 - **Handler:** `BookingTools::getBooking()`
-- **Source:** `fluent-booking/app/Modules/MCP/Tools/BookingTools.php:106`
+- **Source:** `fluent-booking/app/Modules/MCP/Tools/BookingTools.php:105`
 
 ## Input schema
 
@@ -26,7 +26,7 @@ Full detail for one booking by id or hash, including attendee contact details, l
 | `booking_id` | `integer` | No |  |
 | `hash` | `string` | No | The booking hash, as an alternative to booking_id. |
 | `include` | `array<string>` | No | Extra sections to load. Each one costs an additional query. |
-| `timezone` | `string` | No | IANA timezone for the *_local times in the response. |
+| `timezone` | `string` | No | IANA timezone for the times in the result. Default: site timezone. |
 
 ## Example call
 

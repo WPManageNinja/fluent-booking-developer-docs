@@ -7,32 +7,34 @@ description: Filters consumed by integration handlers (Twilio, Google, Outlook, 
 
 Filters consumed by integration handlers (Twilio, Google, Outlook, FluentForm, FluentBoards, FluentCRM, webhooks).
 
-27 unique filter hooks currently map to this category, across 31 call sites.
+37 unique filter hooks currently map to this category, across 42 call sites.
 
 ## Hook Inventory
 
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
-| [`fluent_booking/before_send_integration_data_twilio`](#fluentbookingbeforesendintegrationdatatwilio) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Twilio/Bootstrap.php:157` |
+| [`fluent_booking/before_send_integration_data_twilio`](#fluentbookingbeforesendintegrationdatatwilio) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Twilio/Bootstrap.php:159` |
 | [`fluent_booking/crm_booking_prefill_data`](#fluentbookingcrmbookingprefilldata) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentCRM/CrmContactService.php:94` |
 | [`fluent_booking/crm_meeting_data`](#fluentbookingcrmmeetingdata) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentCRM/FluentCrmInit.php:105` |
 | [`fluent_booking/crm_meetings_limit`](#fluentbookingcrmmeetingslimit) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentCRM/FluentCrmInit.php:79` |
 | [`fluent_booking/crm_meetings_response`](#fluentbookingcrmmeetingsresponse) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentCRM/FluentCrmInit.php:108` |
 | [`fluent_booking/crm_trigger_calendar_options`](#fluentbookingcrmtriggercalendaroptions) | Core | 4 | `fluent-booking/app/Services/Integrations/FluentCRM/BookingCompletedTrigger.php:25` |
-| [`fluent_booking/ff_editor_calendar_options`](#fluentbookingffeditorcalendaroptions) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentForms/BookingElement.php:256` |
+| [`fluent_booking/ff_editor_calendar_options`](#fluentbookingffeditorcalendaroptions) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentForms/BookingElement.php:260` |
 | [`fluent_booking/fluent_board_config_field_options`](#fluentbookingfluentboardconfigfieldoptions) | Core | 1 | `fluent-booking/app/Services/Integrations/FluentBoards/Bootstrap.php:283` |
-| [`fluent_booking/get_available_form_integrations`](#fluentbookinggetavailableformintegrations) | Core | 1 | `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:192` |
-| [`fluent_booking/get_integration_config_field_options_`](#fluentbookinggetintegrationconfigfieldoptions) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:165` |
+| [`fluent_booking/get_available_form_integrations`](#fluentbookinggetavailableformintegrations) | Core | 1 | `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:202` |
+| [`fluent_booking/get_client_field_settings_`](#fluentbookinggetclientfieldsettings) | Core | 1 | `fluent-booking/app/Http/Controllers/IntegrationController.php:14` |
+| [`fluent_booking/get_client_settings_`](#fluentbookinggetclientsettings) | Core | 1 | `fluent-booking/app/Http/Controllers/IntegrationController.php:13` |
+| [`fluent_booking/get_integration_config_field_options_`](#fluentbookinggetintegrationconfigfieldoptions) | Core | 1 | `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:178` |
 | [`fluent_booking/get_integration_defaults_`](#fluentbookinggetintegrationdefaults) | Core | 1 | `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:50` |
 | [`fluent_booking/get_integration_field_settings_`](#fluentbookinggetintegrationfieldsettings) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:35` |
-| [`fluent_booking/get_integration_merge_fields_`](#fluentbookinggetintegrationmergefields) | Core | 2 | `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:146` |
+| [`fluent_booking/get_integration_merge_fields_`](#fluentbookinggetintegrationmergefields) | Core | 2 | `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:159` |
 | [`fluent_booking/get_integration_settings_`](#fluentbookinggetintegrationsettings) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:33` |
 | [`fluent_booking/get_integration_settings_fields_`](#fluentbookinggetintegrationsettingsfields) | Core | 1 | `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:62` |
 | [`fluent_booking/get_integration_values_`](#fluentbookinggetintegrationvalues) | Core | 1 | `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:44` |
 | [`fluent_booking/get_payment_connect_info_`](#fluentbookinggetpaymentconnectinfo) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Hooks/Handlers/GlobalPaymentHandler.php:102` |
 | [`fluent_booking/get_payment_settings_disconnect_`](#fluentbookinggetpaymentsettingsdisconnect) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Hooks/Handlers/GlobalPaymentHandler.php:107` |
-| [`fluent_booking/google_additional_setting_fields`](#fluentbookinggoogleadditionalsettingfields) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:984` |
-| [`fluent_booking/google_event_data`](#fluentbookinggoogleeventdata) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:420` |
+| [`fluent_booking/google_additional_setting_fields`](#fluentbookinggoogleadditionalsettingfields) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:990` |
+| [`fluent_booking/google_event_data`](#fluentbookinggoogleeventdata) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:426` |
 | [`fluent_booking/outlook_additional_setting_fields`](#fluentbookingoutlookadditionalsettingfields) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Outlook/Bootstrap.php:930` |
 | [`fluent_booking/outlook_app_credentials`](#fluentbookingoutlookappcredentials) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Outlook/OutlookHelper.php:13` |
 | [`fluent_booking/outlook_app_redirect_url`](#fluentbookingoutlookappredirecturl) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Outlook/OutlookHelper.php:142` |
@@ -40,6 +42,14 @@ Filters consumed by integration handlers (Twilio, Google, Outlook, FluentForm, F
 | [`fluent_booking/outlook_refresh_token_url`](#fluentbookingoutlookrefreshtokenurl) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Outlook/Client.php:28` |
 | [`fluent_booking/outlook_revoke_url`](#fluentbookingoutlookrevokeurl) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Outlook/Client.php:27` |
 | [`fluent_booking/outlook_token_url`](#fluentbookingoutlooktokenurl) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Calendars/Outlook/Client.php:26` |
+| [`fluent_booking/remote_calendar_connection_feeds`](#fluentbookingremotecalendarconnectionfeeds) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:155` |
+| [`fluent_booking/remote_calendar_providers`](#fluentbookingremotecalendarproviders) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:154` |
+| [`fluent_booking/save_integration_settings_`](#fluentbookingsaveintegrationsettings) | Core | 1 | `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:141` |
+| [`fluent_booking/save_integration_value_`](#fluentbookingsaveintegrationvalue) | Core | 2 | `fluent-booking/app/Services/CalendarService.php:463` |
+| [`fluent_booking/verify_calendar_api`](#fluentbookingverifycalendarapi) | Core | 1 | `fluent-booking/app/Http/Policies/CalendarPolicy.php:30` |
+| [`fluent_booking/verify_save_caldav_credential_`](#fluentbookingverifysavecaldavcredential) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:265` |
+| [`fluent_booking/will_refresh_woo_cart`](#fluentbookingwillrefreshwoocart) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/Woo/Bootstrap.php:42` |
+| [`fluent_booking/zoom_meeting_data`](#fluentbookingzoommeetingdata) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/ZoomMeeting/Bootstrap.php:172` |
 
 <a id="fluentbookingbeforesendintegrationdatatwilio"></a>
 
@@ -51,7 +61,7 @@ Filters consumed by integration handlers (Twilio, Google, Outlook, FluentForm, F
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/Twilio/Bootstrap.php:157`
+- `fluent-booking-pro/app/Services/Integrations/Twilio/Bootstrap.php:159`
 
 **Example**
 
@@ -174,7 +184,7 @@ add_filter('fluent_booking/crm_trigger_calendar_options', function ($value, ...$
 
 **Source locations**
 
-- `fluent-booking/app/Services/Integrations/FluentForms/BookingElement.php:256`
+- `fluent-booking/app/Services/Integrations/FluentForms/BookingElement.php:260`
 
 **Example**
 
@@ -214,12 +224,52 @@ add_filter('fluent_booking/fluent_board_config_field_options', function ($value,
 
 **Source locations**
 
-- `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:192`
+- `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:202`
 
 **Example**
 
 ```php
 add_filter('fluent_booking/get_available_form_integrations', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookinggetclientfieldsettings"></a>
+
+## `fluent_booking/get_client_field_settings_`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Http/Controllers/IntegrationController.php:14`
+
+**Example**
+
+```php
+add_filter('fluent_booking/get_client_field_settings_', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookinggetclientsettings"></a>
+
+## `fluent_booking/get_client_settings_`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Http/Controllers/IntegrationController.php:13`
+
+**Example**
+
+```php
+add_filter('fluent_booking/get_client_settings_', function ($value, ...$rest) {
     return $value;
 }, 10, 1 + count($rest ?? []));
 ```
@@ -234,7 +284,7 @@ add_filter('fluent_booking/get_available_form_integrations', function ($value, .
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:165`
+- `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:178`
 
 **Example**
 
@@ -294,7 +344,7 @@ add_filter('fluent_booking/get_integration_field_settings_', function ($value, .
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:146`
+- `fluent-booking/app/Http/Controllers/CalendarIntegrationController.php:159`
 - `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:46`
 
 **Example**
@@ -415,7 +465,7 @@ add_filter('fluent_booking/get_payment_settings_disconnect_', function ($value, 
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:984`
+- `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:990`
 
 **Example**
 
@@ -435,7 +485,7 @@ add_filter('fluent_booking/google_additional_setting_fields', function ($value, 
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:420`
+- `fluent-booking-pro/app/Services/Integrations/Calendars/Google/Bootstrap.php:426`
 
 **Example**
 
@@ -581,6 +631,167 @@ add_filter('fluent_booking/outlook_revoke_url', function ($value, ...$rest) {
 
 ```php
 add_filter('fluent_booking/outlook_token_url', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingremotecalendarconnectionfeeds"></a>
+
+## `fluent_booking/remote_calendar_connection_feeds`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:155`
+
+**Example**
+
+```php
+add_filter('fluent_booking/remote_calendar_connection_feeds', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingremotecalendarproviders"></a>
+
+## `fluent_booking/remote_calendar_providers`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:154`
+
+**Example**
+
+```php
+add_filter('fluent_booking/remote_calendar_providers', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingsaveintegrationsettings"></a>
+
+## `fluent_booking/save_integration_settings_`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:141`
+
+**Example**
+
+```php
+add_filter('fluent_booking/save_integration_settings_', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingsaveintegrationvalue"></a>
+
+## `fluent_booking/save_integration_value_`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 2
+
+**Source locations**
+
+- `fluent-booking/app/Services/CalendarService.php:463`
+- `fluent-booking/app/Services/Integrations/CalendarIntegrationService.php:113`
+
+**Example**
+
+```php
+add_filter('fluent_booking/save_integration_value_', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingverifycalendarapi"></a>
+
+## `fluent_booking/verify_calendar_api`
+
+- **Type:** filter
+- **Edition:** Core
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking/app/Http/Policies/CalendarPolicy.php:30`
+
+**Example**
+
+```php
+add_filter('fluent_booking/verify_calendar_api', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingverifysavecaldavcredential"></a>
+
+## `fluent_booking/verify_save_caldav_credential_`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Http/Controllers/IntegrationSettingsController.php:265`
+
+**Example**
+
+```php
+add_filter('fluent_booking/verify_save_caldav_credential_', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingwillrefreshwoocart"></a>
+
+## `fluent_booking/will_refresh_woo_cart`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Services/Integrations/Woo/Bootstrap.php:42`
+
+**Example**
+
+```php
+add_filter('fluent_booking/will_refresh_woo_cart', function ($value, ...$rest) {
+    return $value;
+}, 10, 1 + count($rest ?? []));
+```
+
+<a id="fluentbookingzoommeetingdata"></a>
+
+## `fluent_booking/zoom_meeting_data`
+
+- **Type:** filter
+- **Edition:** <span class="pro-badge">PRO</span>
+- **Call sites:** 1
+
+**Source locations**
+
+- `fluent-booking-pro/app/Services/Integrations/ZoomMeeting/Bootstrap.php:172`
+
+**Example**
+
+```php
+add_filter('fluent_booking/zoom_meeting_data', function ($value, ...$rest) {
     return $value;
 }, 10, 1 + count($rest ?? []));
 ```

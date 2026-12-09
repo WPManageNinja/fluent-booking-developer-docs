@@ -23,7 +23,7 @@ Summarise a day's schedule: what is booked, what needs a decision, and what chan
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `date` | `string` | No | Y-m-d. Defaults to today. |
+| `date` | `string` | No | YYYY-MM-DD. Defaults to today. |
 | `host_id` | `integer` | No | Brief for one host only. |
 | `timezone` | `string` | No | IANA zone to report times in. |
 

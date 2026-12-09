@@ -59,6 +59,7 @@ Bookable event type within a calendar (for example, a 15-minute consultation), w
 | `getSettingsAttribute()` | `$settings` |
 | `setLocationSettingsAttribute()` | `$locationSettings` |
 | `getLocationSettingsAttribute()` | `$locationSettings` |
+| `getColorSchemaAttribute()` | `$value` |
 | `getShortDescriptionAttribute()` | `—` |
 | `calendar()` | `—` |
 | `bookings()` | `—` |

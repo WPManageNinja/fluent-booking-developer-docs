@@ -14,21 +14,21 @@ Action hooks fired during the payment lifecycle (Pro) — order creation, paymen
 | Hook | Edition | Call Sites | First Source |
 | --- | --- | --- | --- |
 | [`fluent_booking/after_delete_order`](#fluentbookingafterdeleteorder) | Core | 1 | `fluent-booking/app/Hooks/Handlers/CleanupHandlers/BookingCleaner.php:47` |
-| [`fluent_booking/after_draft_order_created`](#fluentbookingafterdraftordercreated) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:133` |
+| [`fluent_booking/after_draft_order_created`](#fluentbookingafterdraftordercreated) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:134` |
 | [`fluent_booking/after_order_items_created`](#fluentbookingafterorderitemscreated) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/OrderHelper.php:65` |
 | [`fluent_booking/before_delete_order`](#fluentbookingbeforedeleteorder) | Core | 1 | `fluent-booking/app/Hooks/Handlers/CleanupHandlers/BookingCleaner.php:43` |
 | [`fluent_booking/ipn_paypal_action_web_accept`](#fluentbookingipnpaypalactionwebaccept) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Paypal/API/IPN.php:135` |
 | [`fluent_booking/payment/ipn_endpoint_`](#fluentbookingpaymentipnendpoint) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Hooks/Handlers/GlobalPaymentHandler.php:66` |
-| [`fluent_booking/payment/pay_order_with_`](#fluentbookingpaymentpayorderwith) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:143` |
-| [`fluent_booking/payment/payment_settings_update_`](#fluentbookingpaymentpaymentsettingsupdate) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/PaymentMethodController.php:56` |
-| [`fluent_booking/payment/status_changed`](#fluentbookingpaymentstatuschanged) | Core + <span class="pro-badge">PRO</span> | 4 | `fluent-booking/app/Http/Controllers/SchedulesController.php:327` |
-| [`fluent_booking/payment/status_changed_`](#fluentbookingpaymentstatuschanged) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/TransactionController.php:42` |
-| [`fluent_booking/payment/update_payment_status_`](#fluentbookingpaymentupdatepaymentstatus) | <span class="pro-badge">PRO</span> | 2 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:549` |
-| [`fluent_booking/payment/update_payment_status_paid`](#fluentbookingpaymentupdatepaymentstatuspaid) | Core | 2 | `fluent-booking/app/Http/Controllers/SchedulesController.php:266` |
-| [`fluent_booking/refund_payment_`](#fluentbookingrefundpayment) | Core | 2 | `fluent-booking/app/Http/Controllers/SchedulesController.php:290` |
+| [`fluent_booking/payment/pay_order_with_`](#fluentbookingpaymentpayorderwith) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:144` |
+| [`fluent_booking/payment/payment_settings_update_`](#fluentbookingpaymentpaymentsettingsupdate) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/PaymentMethodController.php:49` |
+| [`fluent_booking/payment/status_changed`](#fluentbookingpaymentstatuschanged) | Core + <span class="pro-badge">PRO</span> | 4 | `fluent-booking/app/Http/Controllers/SchedulesController.php:360` |
+| [`fluent_booking/payment/status_changed_`](#fluentbookingpaymentstatuschanged) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/TransactionController.php:75` |
+| [`fluent_booking/payment/update_payment_status_`](#fluentbookingpaymentupdatepaymentstatus) | <span class="pro-badge">PRO</span> | 2 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:628` |
+| [`fluent_booking/payment/update_payment_status_paid`](#fluentbookingpaymentupdatepaymentstatuspaid) | Core | 2 | `fluent-booking/app/Http/Controllers/SchedulesController.php:279` |
+| [`fluent_booking/refund_payment_`](#fluentbookingrefundpayment) | Core | 2 | `fluent-booking/app/Http/Controllers/SchedulesController.php:303` |
 | [`fluent_booking/register_payment_methods`](#fluentbookingregisterpaymentmethods) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Hooks/Handlers/GlobalPaymentHandler.php:32` |
-| [`fluent_booking/transaction_updated`](#fluentbookingtransactionupdated) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/TransactionController.php:46` |
-| [`fluent-booking/before_render_payment_method_`](#fluentbookingbeforerenderpaymentmethod) | <span class="pro-badge">PRO</span> | 3 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Offline/Offline.php:224` |
+| [`fluent_booking/transaction_updated`](#fluentbookingtransactionupdated) | <span class="pro-badge">PRO</span> | 1 | `fluent-booking-pro/app/Http/Controllers/TransactionController.php:79` |
+| [`fluent-booking/before_render_payment_method_`](#fluentbookingbeforerenderpaymentmethod) | <span class="pro-badge">PRO</span> | 3 | `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Offline/Offline.php:238` |
 
 <a id="fluentbookingafterdeleteorder"></a>
 
@@ -60,7 +60,7 @@ add_action('fluent_booking/after_delete_order', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:133`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:134`
 
 **Example**
 
@@ -160,7 +160,7 @@ add_action('fluent_booking/payment/ipn_endpoint_', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:143`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:144`
 
 **Example**
 
@@ -180,7 +180,7 @@ add_action('fluent_booking/payment/pay_order_with_', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Http/Controllers/PaymentMethodController.php:56`
+- `fluent-booking-pro/app/Http/Controllers/PaymentMethodController.php:49`
 
 **Example**
 
@@ -200,10 +200,10 @@ add_action('fluent_booking/payment/payment_settings_update_', function (...$args
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/SchedulesController.php:327`
-- `fluent-booking-pro/app/Http/Controllers/TransactionController.php:41`
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:514`
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:693`
+- `fluent-booking/app/Http/Controllers/SchedulesController.php:360`
+- `fluent-booking-pro/app/Http/Controllers/TransactionController.php:74`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:543`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:816`
 
 **Example**
 
@@ -223,7 +223,7 @@ add_action('fluent_booking/payment/status_changed', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Http/Controllers/TransactionController.php:42`
+- `fluent-booking-pro/app/Http/Controllers/TransactionController.php:75`
 
 **Example**
 
@@ -243,8 +243,8 @@ add_action('fluent_booking/payment/status_changed_', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:549`
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:694`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:628`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/BasePaymentMethod.php:817`
 
 **Example**
 
@@ -264,8 +264,8 @@ add_action('fluent_booking/payment/update_payment_status_', function (...$args) 
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/SchedulesController.php:266`
-- `fluent-booking/app/Modules/MCP/Support/BookingWriter.php:681`
+- `fluent-booking/app/Http/Controllers/SchedulesController.php:279`
+- `fluent-booking/app/Modules/MCP/Support/BookingWriter.php:732`
 
 **Example**
 
@@ -285,8 +285,8 @@ add_action('fluent_booking/payment/update_payment_status_paid', function (...$ar
 
 **Source locations**
 
-- `fluent-booking/app/Http/Controllers/SchedulesController.php:290`
-- `fluent-booking/app/Modules/MCP/Support/BookingWriter.php:822`
+- `fluent-booking/app/Http/Controllers/SchedulesController.php:303`
+- `fluent-booking/app/Modules/MCP/Support/BookingWriter.php:917`
 
 **Example**
 
@@ -326,7 +326,7 @@ add_action('fluent_booking/register_payment_methods', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Http/Controllers/TransactionController.php:46`
+- `fluent-booking-pro/app/Http/Controllers/TransactionController.php:79`
 
 **Example**
 
@@ -346,9 +346,9 @@ add_action('fluent_booking/transaction_updated', function (...$args) {
 
 **Source locations**
 
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Offline/Offline.php:224`
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Paypal/Paypal.php:440`
-- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Stripe/Stripe.php:703`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Offline/Offline.php:238`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Paypal/Paypal.php:460`
+- `fluent-booking-pro/app/Services/Integrations/PaymentMethods/Stripe/Stripe.php:852`
 
 **Example**
 

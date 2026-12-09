@@ -5,7 +5,7 @@ description: Source-verified smartcode reference for FluentBooking email and tem
 
 # Smartcodes
 
-Smartcodes are the <code v-pre>{{group.key}}</code> placeholders email templates, landing pages, and notification bodies are written with. 59 are declared in `Helper::getEditorShortCodes()`; a few more are derived per event at runtime.
+Smartcodes are the <code v-pre>{{group.key}}</code> placeholders email templates, landing pages, and notification bodies are written with. 60 are declared in `Helper::getEditorShortCodes()`; a few more are derived per event at runtime.
 
 Codes marked **HTML only** are offered exclusively in contexts that accept markup — a plain-text email body does not get them. The `##code##` form is used where a value has to survive being placed in an `href`.
 
@@ -16,7 +16,7 @@ Codes marked **HTML only** are offered exclusively in contexts that accept marku
 | [Attendee Data](#guest) | `guest` | 9 |
 | [Booking Data](#booking) | `booking` | 34 |
 | [Host Data](#host) | `host` | 3 |
-| [Other](#other) | `other` | 7 |
+| [Other](#other) | `other` | 8 |
 | [Payment Data](#payment) | `payment` | 6 |
 
 <a id="guest"></a>
@@ -93,6 +93,7 @@ Codes marked **HTML only** are offered exclusively in contexts that accept marku
 | Smartcode | Description | HTML only |
 | --- | --- | --- |
 | <code v-pre>{{event.id}}</code> | Event ID | No |
+| <code v-pre>##event.booking_url##</code> | Event Booking Page URL | No |
 | <code v-pre>{{calendar.id}}</code> | Calendar ID | No |
 | <code v-pre>{{event.title}}</code> | Event Title | No |
 | <code v-pre>{{calendar.title}}</code> | Calendar Title | No |
@@ -142,4 +143,4 @@ add_filter('fluent_booking/editor_shortcodes_groups', function ($groups, $calend
 ```
 :::
 
-Parsed from `fluent-booking/app/Services/Helper.php:1904`.
+Parsed from `fluent-booking/app/Services/Helper.php:2155`.

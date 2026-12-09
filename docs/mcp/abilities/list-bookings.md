@@ -1,12 +1,12 @@
 ---
 title: List bookings
-description: List bookings with filters. Returns a compact row per booking; attendee emails are masked unless include_pii is set. Use get-booking for one booking in full.
+description: List bookings filtered by period, status, date range, event type, host or attendee, one compact row per booking. Times are ISO 8601 with the offset; attendee emails are masked unl…
 outline: false
 ---
 
 # `fluent-booking/list-bookings`
 
-List bookings with filters. Returns a compact row per booking; attendee emails are masked unless include_pii is set. Use get-booking for one booking in full.
+List bookings filtered by period, status, date range, event type, host or attendee, one compact row per booking. Times are ISO 8601 with the offset; attendee emails are masked unless include_pii is set. Use get-booking for one booking in full.
 
 ## Ability
 
@@ -23,7 +23,7 @@ List bookings with filters. Returns a compact row per booking; attendee emails a
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `period` | `string` | No | Computed bucket. Defaults to upcoming. |
+| `period` | `string` | No | Computed bucket. Defaults to upcoming, or to all when from or to is set. |
 | `status` | `array<string>` | No | Filter by raw status values instead of a period bucket. |
 | `calendar_id` | `integer` | No |  |
 | `event_id` | `integer` | No |  |
@@ -31,9 +31,9 @@ List bookings with filters. Returns a compact row per booking; attendee emails a
 | `host_id` | `integer` | No |  |
 | `email` | `string` | No | Exact attendee email match. |
 | `search` | `string` | No | Free-text search across attendee name, email and phone. |
-| `from` | `string` | No | Start of the booking date range, Y-m-d. |
-| `to` | `string` | No | End of the booking date range, Y-m-d. |
-| `timezone` | `string` | No | IANA timezone for the *_local times in the response. Defaults to the site timezone. |
+| `from` | `string` | No | First day of the range, YYYY-MM-DD, a day in timezone. Filters on the booking start. |
+| `to` | `string` | No | Last day of the range, YYYY-MM-DD, inclusive. |
+| `timezone` | `string` | No | IANA timezone for from, to and the times in the result. Default: site timezone. |
 | `group_bookings` | `boolean` | No | Collapse group bookings to one row, matching the admin list. Default true. |
 | `include_pii` | `boolean` | No | Return unmasked attendee emails. Requires read access to all bookings. |
 | `page` | `integer` | No |  |
